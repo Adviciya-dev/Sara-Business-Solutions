@@ -119,7 +119,11 @@ const Header = ({ onOpenPalette }) => {
                         className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-screen max-w-5xl"
                         data-testid="mega-menu"
                       >
-                        <div className="glass rounded-2xl p-6 shadow-2xl">
+                        <div className={`rounded-2xl p-6 shadow-2xl backdrop-blur-xl border ${
+                          isDark 
+                            ? 'bg-sara-navy/95 border-white/10' 
+                            : 'bg-white/95 border-gray-200'
+                        }`}>
                           <div className="grid grid-cols-3 gap-6">
                             {servicesData.categories.map((category, index) => (
                               <motion.div
@@ -133,7 +137,7 @@ const Header = ({ onOpenPalette }) => {
                                   className="flex items-center gap-2 mb-3 group"
                                   data-testid={`mega-menu-category-${category.id}`}
                                 >
-                                  <span className={`font-semibold ${getCategoryColor(category.id)} group-hover:opacity-80`}>
+                                  <span className={`font-semibold group-hover:opacity-80`} style={{ color: category.color }}>
                                     {getLocalizedValue(category.name)}
                                   </span>
                                 </Link>
