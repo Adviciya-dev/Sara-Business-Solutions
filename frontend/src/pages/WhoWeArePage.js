@@ -25,7 +25,7 @@ const WhoWeArePage = () => {
   return (
     <div className="min-h-screen pt-24" data-testid="who-we-are-page">
       {/* Hero */}
-      <section className="py-20 bg-sara-surface relative overflow-hidden">
+      <section className="py-20 bg-gray-50 dark:bg-sara-surface relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <img 
             src="https://images.pexels.com/photos/5257001/pexels-photo-5257001.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
@@ -86,7 +86,7 @@ const WhoWeArePage = () => {
       </section>
 
       {/* Values */}
-      <section className="py-16 bg-sara-surface">
+      <section className="py-16 bg-gray-50 dark:bg-sara-surface">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -163,7 +163,7 @@ const WhoWeArePage = () => {
       </section>
 
       {/* Partners */}
-      <section className="py-16 bg-sara-surface">
+      <section className="py-16 bg-gray-50 dark:bg-sara-surface">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

@@ -130,7 +130,7 @@ const CategoryPage = () => {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-sara-surface">
+      <section className="py-16 bg-gray-50 dark:bg-sara-surface">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl md:text-3xl font-bold font-heading text-foreground mb-4">
             {isRTL ? 'هل أنت مهتم بخدماتنا؟' : 'Interested in our services?'}

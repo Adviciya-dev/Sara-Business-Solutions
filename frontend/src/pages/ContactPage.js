@@ -231,7 +231,7 @@ const ContactPage = () => {
                 </div>
               </div>
 
-              <div className="p-6 rounded-2xl bg-sara-surface border border-border">
+              <div className="p-6 rounded-2xl bg-gray-50 dark:bg-sara-surface border border-border">
                 <h3 className="font-semibold text-foreground mb-4">
                   {isRTL ? 'ساعات العمل' : 'Business Hours'}
                 </h3>
