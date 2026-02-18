@@ -1103,7 +1103,7 @@ const FinalCTASection = () => {
   
   return (
     <section 
-      className={`py-24 relative overflow-hidden ${
+      className={`py-14 relative overflow-hidden ${
         isDark 
           ? 'bg-gradient-to-br from-sara-navy via-sara-surface to-sara-navy' 
           : 'bg-gradient-to-br from-cyan-50 via-white to-purple-50'
@@ -1140,7 +1140,7 @@ const FinalCTASection = () => {
             whileInView={{ scale: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2, type: 'spring' }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-sara-cyan/20 to-purple-500/20 mb-6"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-sara-cyan/20 to-purple-500/20 mb-4"
           >
             <Sparkles className="w-4 h-4 text-sara-cyan" />
             <span className={`text-sm font-medium ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
@@ -1148,16 +1148,15 @@ const FinalCTASection = () => {
             </span>
           </motion.div>
 
-          <h2 className={`text-3xl md:text-4xl font-bold font-heading mb-6 ${
+          <h2 className={`text-2xl md:text-3xl font-bold font-heading mb-5 ${
             isDark ? 'text-white' : 'text-gray-900'
           }`}>
             {t('cta.title')}
           </h2>
-          <div className="flex flex-wrap justify-center gap-4">
+          <div className="flex flex-wrap justify-center gap-3">
             <Link to="/contact">
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                 <Button 
-                  size="lg" 
                   className="bg-sara-cyan hover:bg-sara-cyanHover text-white rounded-full px-8 shadow-lg shadow-sara-cyan/30"
                   data-testid="final-cta-button"
                 >
