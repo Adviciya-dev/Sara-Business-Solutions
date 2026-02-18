@@ -797,7 +797,7 @@ const SuccessStoriesSection = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
+      className={`py-12 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
       data-testid="success-stories-section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -805,45 +805,45 @@ const SuccessStoriesSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center mb-12"
+          className="text-center mb-8"
         >
-          <h2 className={`text-3xl md:text-4xl font-bold font-heading mb-4 ${
+          <h2 className={`text-2xl md:text-3xl font-bold font-heading mb-3 ${
             isDark ? 'text-white' : 'text-gray-900'
           }`}>
             {t('successStoriesSection.title')}
           </h2>
-          <p className={`max-w-2xl mx-auto ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
+          <p className={`max-w-2xl mx-auto text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
             {t('successStoriesSection.subtitle')}
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-4">
           {stories.map((story, index) => (
             <motion.div
               key={story.id}
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ delay: index * 0.15, duration: 0.5 }}
+              transition={{ delay: index * 0.1, duration: 0.4 }}
               whileHover={{ y: -5 }}
               className="group"
             >
-              <div className={`p-6 rounded-2xl border h-full flex flex-col transition-all ${
+              <div className={`p-5 rounded-xl border h-full flex flex-col transition-all ${
                 isDark 
                   ? 'bg-card border-border hover:border-sara-cyan/30' 
                   : 'bg-white border-gray-200 hover:border-sara-cyan/50 shadow-md hover:shadow-lg'
               }`}>
-                <Badge variant="outline" className="w-fit mb-4">{story.industry}</Badge>
+                <Badge variant="outline" className="w-fit mb-3 text-xs">{story.industry}</Badge>
                 <h4 className={`font-semibold mb-2 ${isDark ? 'text-white' : 'text-gray-900'}`}>
                   {story.client}
                 </h4>
-                <div className="space-y-3 flex-1">
+                <div className="space-y-2 flex-1">
                   <div>
-                    <p className={`text-xs uppercase tracking-wider mb-1 ${
+                    <p className={`text-[10px] uppercase tracking-wider mb-0.5 ${
                       isDark ? 'text-gray-500' : 'text-gray-400'
                     }`}>
                       {isRTL ? 'التحدي' : 'Challenge'}
                     </p>
-                    <p className={`text-sm ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
+                    <p className={`text-xs ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
                       {story.challenge}
                     </p>
                   </div>
