@@ -46,7 +46,7 @@ const LeadFormSection = () => {
 
   return (
     <section 
-      className={`py-24 relative overflow-hidden ${isDark ? 'bg-sara-navy' : 'bg-gradient-to-br from-purple-50 via-white to-cyan-50'}`}
+      className={`py-14 relative overflow-hidden ${isDark ? 'bg-sara-navy' : 'bg-gradient-to-br from-purple-50 via-white to-cyan-50'}`}
       data-testid="lead-form-section"
     >
       {/* Floating decorations */}
