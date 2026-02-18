@@ -67,23 +67,23 @@ const ServiceDetailPage = () => {
   return (
     <div className="min-h-screen pt-24" data-testid={`service-detail-page-${service.id}`}>
       {/* Hero */}
-      <section className="py-16 bg-sara-surface">
+      <section className="py-16 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 dark:from-sara-navy dark:via-sara-surface dark:to-sara-navy">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumb */}
-          <nav className="flex items-center gap-2 text-sm text-muted-foreground mb-8">
-            <Link to="/" className="hover:text-foreground transition-colors">
+          <nav className="flex items-center gap-2 text-sm text-gray-400 mb-8">
+            <Link to="/" className="hover:text-white transition-colors">
               {t('nav.home')}
             </Link>
             <ChevronRight className={`w-4 h-4 ${isRTL ? 'rotate-180' : ''}`} />
-            <Link to="/services" className="hover:text-foreground transition-colors">
+            <Link to="/services" className="hover:text-white transition-colors">
               {t('nav.services')}
             </Link>
             <ChevronRight className={`w-4 h-4 ${isRTL ? 'rotate-180' : ''}`} />
-            <Link to={`/services/${category.slug}`} className="hover:text-foreground transition-colors">
+            <Link to={`/services/${category.slug}`} className="hover:text-white transition-colors">
               {getLocalizedValue(category.name)}
             </Link>
             <ChevronRight className={`w-4 h-4 ${isRTL ? 'rotate-180' : ''}`} />
-            <span className="text-foreground">{getLocalizedValue(service.name)}</span>
+            <span className="text-white">{getLocalizedValue(service.name)}</span>
           </nav>
 
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -94,19 +94,19 @@ const ServiceDetailPage = () => {
             >
               <Badge 
                 className="mb-4"
-                style={{ backgroundColor: `${category.color}20`, color: category.color }}
+                style={{ backgroundColor: `${category.color}30`, color: category.color }}
               >
                 {getLocalizedValue(category.name)}
               </Badge>
-              <h1 className="text-4xl md:text-5xl font-bold font-heading text-foreground mb-6">
+              <h1 className="text-4xl md:text-5xl font-bold font-heading text-white mb-6">
                 {getLocalizedValue(service.name)}
               </h1>
-              <p className="text-lg text-muted-foreground mb-8">
+              <p className="text-lg text-gray-300 mb-8">
                 {getLocalizedValue(service.shortDesc)}
               </p>
               <div className="flex flex-wrap gap-2 mb-8">
                 {service.tags.map((tag) => (
-                  <Badge key={tag} variant="outline">
+                  <Badge key={tag} variant="outline" className="border-gray-500 text-gray-300">
                     {tag}
                   </Badge>
                 ))}
@@ -115,7 +115,7 @@ const ServiceDetailPage = () => {
                 <Link to="/contact">
                   <Button 
                     size="lg" 
-                    className="rounded-full px-8"
+                    className="rounded-full px-8 text-white"
                     style={{ backgroundColor: category.color }}
                     data-testid="service-cta-demo"
                   >
@@ -124,7 +124,7 @@ const ServiceDetailPage = () => {
                   </Button>
                 </Link>
                 <Link to="/contact">
-                  <Button size="lg" variant="outline" className="rounded-full px-8">
+                  <Button size="lg" variant="outline" className="rounded-full px-8 border-gray-500 text-white hover:bg-white/10">
                     {isRTL ? 'تحدث مع فريقنا' : 'Talk to our team'}
                   </Button>
                 </Link>
