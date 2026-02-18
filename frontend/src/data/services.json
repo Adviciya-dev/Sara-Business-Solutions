@@ -1,64 +1,6 @@
 {
   "categories": [
     {
-      "id": "advanced-solutions-technology",
-      "slug": "advanced-solutions-technology",
-      "name": {
-        "en": "Advanced Solutions & Technology",
-        "ar": "الحلول المتقدمة والتكنولوجيا"
-      },
-      "description": {
-        "en": "Cutting-edge digital marketing, web development, and quality assurance solutions to accelerate your business growth.",
-        "ar": "حلول تسويق رقمي متطورة وتطوير مواقع وضمان جودة لتسريع نمو أعمالك."
-      },
-      "icon": "Rocket",
-      "color": "#2DD4BF",
-      "services": [
-        {
-          "id": "seo-aeo-geo",
-          "slug": "seo-aeo-geo",
-          "name": { "en": "SEO, AEO & GEO Services", "ar": "خدمات تحسين محركات البحث" },
-          "shortDesc": { "en": "Dominate search rankings with AI-optimized SEO strategies", "ar": "تصدر نتائج البحث مع استراتيجيات SEO المدعومة بالذكاء الاصطناعي" },
-          "tags": ["SEO", "AI", "Growth"]
-        },
-        {
-          "id": "content-marketing",
-          "slug": "content-marketing",
-          "name": { "en": "Content Marketing", "ar": "تسويق المحتوى" },
-          "shortDesc": { "en": "Engaging content that converts visitors into customers", "ar": "محتوى جذاب يحول الزوار إلى عملاء" },
-          "tags": ["Marketing", "Content", "Strategy"]
-        },
-        {
-          "id": "growth-marketing",
-          "slug": "growth-marketing",
-          "name": { "en": "Growth Marketing", "ar": "تسويق النمو" },
-          "shortDesc": { "en": "Data-driven campaigns on Google, Meta, LinkedIn, Amazon & X", "ar": "حملات قائمة على البيانات على جوجل وميتا ولينكد إن" },
-          "tags": ["Ads", "Growth", "Analytics"]
-        },
-        {
-          "id": "web-development",
-          "slug": "web-development",
-          "name": { "en": "Web Development", "ar": "تطوير المواقع" },
-          "shortDesc": { "en": "Enterprise-grade websites and web applications", "ar": "مواقع وتطبيقات ويب بمستوى المؤسسات" },
-          "tags": ["Development", "Enterprise"]
-        },
-        {
-          "id": "mobile-app-development",
-          "slug": "mobile-app-development",
-          "name": { "en": "Mobile Application Development", "ar": "تطوير تطبيقات الجوال" },
-          "shortDesc": { "en": "Native and cross-platform mobile solutions", "ar": "حلول جوال أصلية ومتعددة المنصات" },
-          "tags": ["Mobile", "iOS", "Android"]
-        },
-        {
-          "id": "qa-testing",
-          "slug": "qa-testing",
-          "name": { "en": "Quality Assurance & Testing", "ar": "ضمان الجودة والاختبار" },
-          "shortDesc": { "en": "Comprehensive QA services to ensure flawless products", "ar": "خدمات ضمان جودة شاملة لمنتجات خالية من الأخطاء" },
-          "tags": ["QA", "Testing", "Automation"]
-        }
-      ]
-    },
-    {
       "id": "government-portals",
       "slug": "government-portals",
       "name": {
@@ -161,6 +103,64 @@
           "name": { "en": "Cloud PBX", "ar": "نظام الهاتف السحابي" },
           "shortDesc": { "en": "Cloud-based phone system for business communications", "ar": "نظام هاتف سحابي لاتصالات الأعمال" },
           "tags": ["Cloud", "VoIP", "Communication"]
+        }
+      ]
+    },
+    {
+      "id": "advanced-solutions-technology",
+      "slug": "advanced-solutions-technology",
+      "name": {
+        "en": "Advanced Solutions & Technology",
+        "ar": "الحلول المتقدمة والتكنولوجيا"
+      },
+      "description": {
+        "en": "Cutting-edge digital marketing, web development, and quality assurance solutions to accelerate your business growth.",
+        "ar": "حلول تسويق رقمي متطورة وتطوير مواقع وضمان جودة لتسريع نمو أعمالك."
+      },
+      "icon": "Rocket",
+      "color": "#2DD4BF",
+      "services": [
+        {
+          "id": "seo-aeo-geo",
+          "slug": "seo-aeo-geo",
+          "name": { "en": "SEO, AEO & GEO Services", "ar": "خدمات تحسين محركات البحث" },
+          "shortDesc": { "en": "Dominate search rankings with AI-optimized SEO strategies", "ar": "تصدر نتائج البحث مع استراتيجيات SEO المدعومة بالذكاء الاصطناعي" },
+          "tags": ["SEO", "AI", "Growth"]
+        },
+        {
+          "id": "content-marketing",
+          "slug": "content-marketing",
+          "name": { "en": "Content Marketing", "ar": "تسويق المحتوى" },
+          "shortDesc": { "en": "Engaging content that converts visitors into customers", "ar": "محتوى جذاب يحول الزوار إلى عملاء" },
+          "tags": ["Marketing", "Content", "Strategy"]
+        },
+        {
+          "id": "growth-marketing",
+          "slug": "growth-marketing",
+          "name": { "en": "Growth Marketing", "ar": "تسويق النمو" },
+          "shortDesc": { "en": "Data-driven campaigns on Google, Meta, LinkedIn, Amazon & X", "ar": "حملات قائمة على البيانات على جوجل وميتا ولينكد إن" },
+          "tags": ["Ads", "Growth", "Analytics"]
+        },
+        {
+          "id": "web-development",
+          "slug": "web-development",
+          "name": { "en": "Web Development", "ar": "تطوير المواقع" },
+          "shortDesc": { "en": "Enterprise-grade websites and web applications", "ar": "مواقع وتطبيقات ويب بمستوى المؤسسات" },
+          "tags": ["Development", "Enterprise"]
+        },
+        {
+          "id": "mobile-app-development",
+          "slug": "mobile-app-development",
+          "name": { "en": "Mobile Application Development", "ar": "تطوير تطبيقات الجوال" },
+          "shortDesc": { "en": "Native and cross-platform mobile solutions", "ar": "حلول جوال أصلية ومتعددة المنصات" },
+          "tags": ["Mobile", "iOS", "Android"]
+        },
+        {
+          "id": "qa-testing",
+          "slug": "qa-testing",
+          "name": { "en": "Quality Assurance & Testing", "ar": "ضمان الجودة والاختبار" },
+          "shortDesc": { "en": "Comprehensive QA services to ensure flawless products", "ar": "خدمات ضمان جودة شاملة لمنتجات خالية من الأخطاء" },
+          "tags": ["QA", "Testing", "Automation"]
         }
       ]
     },
