@@ -36,6 +36,9 @@ const HomePage = () => {
       {/* Hero Section */}
       <HeroSection />
       
+      {/* Clients & Trust Section */}
+      <TrustBadgesSection />
+      
       {/* Video Showcase */}
       <VideoShowcase />
       
@@ -47,6 +50,9 @@ const HomePage = () => {
       
       {/* Find My Solution Wizard */}
       <WizardSection />
+      
+      {/* Lead Form Section */}
+      <LeadFormSection />
       
       {/* Success Stories */}
       <SuccessStoriesSection />
@@ -60,8 +66,9 @@ const HomePage = () => {
       {/* Final CTA */}
       <FinalCTASection />
       
-      {/* WhatsApp Button */}
+      {/* Floating Elements */}
       <WhatsAppButton />
+      <FloatingLeadForm />
     </div>
   );
 };
