@@ -305,23 +305,25 @@ Remember: Short, helpful, actionable responses. No long paragraphs."""
 
 def get_fallback_response(message: str) -> str:
     if any(word in message for word in ["muqeem", "مقيم", "visa", "expatriate"]):
-        return "MUQEEM is our comprehensive expatriate management system. It handles visa services, residence permits, and compliance with Saudi regulations. Would you like to schedule a demo or learn more about specific features?"
+        return "**MUQEEM** - Expatriate Management\n\n• 70% faster visa processing\n• 100% compliance rate\n• Auto-renewal reminders\n\nWant to see a demo?"
     elif any(word in message for word in ["tamm", "تم", "abu dhabi"]):
-        return "TAMM is our integration with Abu Dhabi government services. It streamlines access to various UAE government portals. How can I help you with TAMM services?"
+        return "**TAMM** - Abu Dhabi Government Services\n\n• Trade license management\n• Employee visa processing\n• Single portal access\n\nHow can I help you with TAMM?"
     elif any(word in message for word in ["bayzat", "بيزات", "hr", "payroll", "salary"]):
-        return "BAYZAT is our all-in-one HR, payroll, and insurance platform. It automates HR processes and ensures compliance. Would you like to see how it can help your organization?"
+        return "**BAYZAT** - HR & Payroll Platform\n\n• 80% admin time saved\n• WPS compliant\n• Health insurance included\n\nWant to learn more?"
     elif any(word in message for word in ["rasid", "راصد", "fleet", "tracking", "vehicle"]):
-        return "RASID is our advanced fleet tracking and management system. It provides real-time GPS tracking, maintenance alerts, and driver behavior monitoring. Interested in a demo?"
+        return "**RASID** - Fleet Management\n\n• Real-time GPS tracking\n• 40% cost reduction\n• Driver behavior monitoring\n\nInterested in a demo?"
     elif any(word in message for word in ["cloud pbx", "phone", "telecom", "call"]):
-        return "Our Cloud PBX solution provides enterprise-grade business communications. Features include virtual numbers, call routing, IVR, and analytics. Want to learn more?"
+        return "**Cloud PBX** - Business Phone System\n\n• 60% cost savings\n• Work from anywhere\n• HD voice & video\n\nWant to learn more?"
     elif any(word in message for word in ["seo", "marketing", "website", "digital"]):
-        return "Our Advanced Solutions team offers SEO, Content Marketing, Growth Marketing, Web Development, and Mobile App Development. Which area interests you most?"
-    elif any(word in message for word in ["meeting", "consultation", "contact", "book"]):
-        return "I'd be happy to help you schedule a consultation! Please share your name, company, and email, or fill out the contact form on our website. Our team will reach out within 24 hours."
-    elif any(word in message for word in ["مرحبا", "اهلا", "hello", "hi"]):
-        return "Hello! Welcome to SARA Business Solutions. I'm Kaleem, your AI assistant. How can I help you today? I can tell you about our services in Government Portals, HR, Fleet Management, Telecom, or AI Solutions."
+        return "**Digital Marketing Services:**\n\n1. SEO/AEO/GEO - Search optimization\n2. Growth Marketing - Paid ads\n3. Content Marketing - Articles & videos\n4. Web/Mobile Development\n\nWhich interests you?"
+    elif any(word in message for word in ["meeting", "consultation", "contact", "book", "demo"]):
+        return "Happy to help! To book a consultation:\n\n1. Share your name & email\n2. Or click 'Book a Demo' button\n3. Our team responds within 24 hours\n\nWhat's your email?"
+    elif any(word in message for word in ["price", "cost", "pricing", "سعر"]):
+        return "Pricing depends on your needs:\n\n• Company size\n• Features required\n• Implementation scope\n\nBook a free consultation for a custom quote!"
+    elif any(word in message for word in ["مرحبا", "اهلا", "hello", "hi", "hey"]):
+        return "Hello! 👋 I'm Kaleem, SARA's AI assistant.\n\nI can help with:\n• Government portals (MUQEEM, TAMM)\n• HR & Payroll (BAYZAT)\n• Fleet tracking (RASID)\n• Business phones (Cloud PBX)\n\nWhat interests you?"
     else:
-        return "Thank you for your message! I'm Kaleem, SARA's AI assistant. I can help you with information about our services: Government Portals (MUQEEM, TAMM), HR Solutions (BAYZAT, SOLUT), Fleet Management (RASID), Telecom (Cloud PBX), and AI Solutions. What would you like to know more about?"
+        return "I'm Kaleem, SARA's AI assistant! 🤖\n\nOur solutions:\n1. **MUQEEM** - Visa management\n2. **BAYZAT** - HR & payroll\n3. **RASID** - Fleet tracking\n4. **Cloud PBX** - Business phones\n5. **AI & Marketing** - Digital growth\n\nWhich would you like to explore?"
 
 @api_router.get("/chat/history/{session_id}")
 async def get_chat_history(session_id: str):
