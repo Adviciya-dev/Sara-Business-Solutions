@@ -27,14 +27,17 @@ import WhatsAppButton from '../components/WhatsAppButton';
 import FloatingLeadForm from '../components/FloatingLeadForm';
 import LeadFormSection from '../components/LeadFormSection';
 
+import QuickAssessmentQuiz from '../components/QuickAssessmentQuiz';
+
 const HomePage = () => {
   return (
     <div className="min-h-screen" data-testid="home-page">
       <HeroSection />
       <TrustBadgesSection />
-      <VideoShowcase />
       <ServiceUniverse />
       <CategoryOverviews />
+      <QuickAssessmentQuiz />
+      <VideoShowcase />
       <WizardSection />
       <LeadFormSection />
       <SuccessStoriesSection />
