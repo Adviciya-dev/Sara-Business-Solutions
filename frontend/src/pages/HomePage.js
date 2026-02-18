@@ -364,7 +364,7 @@ const TrustBadgesSection = () => {
   return (
     <section 
       ref={ref}
-      className={`py-16 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
+      className={`py-10 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
       data-testid="trust-badges-section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -448,7 +448,7 @@ const VideoShowcase = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
+      className={`py-12 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
       data-testid="video-showcase"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -552,7 +552,7 @@ const ServiceUniverse = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 relative overflow-hidden ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
+      className={`py-12 relative overflow-hidden ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
       data-testid="service-universe-section"
     >
       {/* Floating background elements */}
