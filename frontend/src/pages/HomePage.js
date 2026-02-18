@@ -983,31 +983,34 @@ const BlogPreviewSection = () => {
   const posts = [
     {
       id: 1,
-      title: isRTL ? 'كيف يبسط مقيم إدارة التأشيرات' : 'How MUQEEM Simplifies Visa Management',
-      excerpt: isRTL ? 'تعرف على تكامل البوابات الحكومية...' : 'Learn about government portal integration...',
-      category: isRTL ? 'حكومي' : 'Government',
-      image: 'https://images.pexels.com/photos/29546669/pexels-photo-29546669.jpeg?auto=compress&cs=tinysrgb&w=600',
+      slug: 'muqeem-visa-management-2024',
+      title: isRTL ? 'كيف يحدث مقيم ثورة في إدارة التأشيرات' : 'How MUQEEM Revolutionizes Visa Management',
+      excerpt: isRTL ? 'اكتشف كيف يقوم مقيم بأتمتة إدارة الوافدين...' : 'Discover how MUQEEM automates expatriate management...',
+      category: isRTL ? 'البوابات الحكومية' : 'Government Portals',
+      image: 'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800',
     },
     {
       id: 2,
-      title: isRTL ? 'مستقبل الموارد البشرية بالذكاء الاصطناعي' : 'The Future of HR with AI',
-      excerpt: isRTL ? 'اكتشف تحول الموارد البشرية...' : 'Discover HR transformation...',
-      category: isRTL ? 'الذكاء الاصطناعي' : 'AI & Technology',
-      image: 'https://images.unsplash.com/photo-1644350341494-2ddc19a69c8e?w=600',
+      slug: 'ai-hr-transformation',
+      title: isRTL ? 'مستقبل الموارد البشرية بالذكاء الاصطناعي' : 'The Future of HR: AI-Powered Management',
+      excerpt: isRTL ? 'تعلم كيف يحول الذكاء الاصطناعي عمليات الموارد البشرية...' : 'Learn how AI is transforming HR operations...',
+      category: isRTL ? 'الموارد البشرية والتكنولوجيا' : 'HR & Technology',
+      image: 'https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800',
     },
     {
       id: 3,
-      title: isRTL ? 'تحسين الأسطول: خفض التكاليف 40%' : 'Fleet Optimization: 40% Cost Reduction',
-      excerpt: isRTL ? 'دراسة حالة راصد...' : 'RASID case study...',
+      slug: 'fleet-optimization-rasid',
+      title: isRTL ? 'تحسين الأسطول: كيف حقق راصد تخفيض 40%' : 'Fleet Optimization: 40% Cost Reduction with RASID',
+      excerpt: isRTL ? 'دراسة حالة شركة لوجستية سعودية...' : 'Case study of a Saudi logistics company...',
       category: isRTL ? 'إدارة الأسطول' : 'Fleet Management',
-      image: 'https://images.pexels.com/photos/35501717/pexels-photo-35501717.jpeg?w=600',
+      image: 'https://images.pexels.com/photos/2199293/pexels-photo-2199293.jpeg?auto=compress&cs=tinysrgb&w=800',
     },
   ];
 
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
+      className={`py-12 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
       data-testid="blog-preview-section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1015,36 +1018,36 @@ const BlogPreviewSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="flex items-center justify-between mb-12"
+          className="flex items-center justify-between mb-8"
         >
           <div>
-            <h2 className={`text-3xl md:text-4xl font-bold font-heading mb-2 ${
+            <h2 className={`text-2xl md:text-3xl font-bold font-heading mb-2 ${
               isDark ? 'text-white' : 'text-gray-900'
             }`}>
               {t('blog.title')}
             </h2>
-            <p className={isDark ? 'text-gray-400' : 'text-gray-600'}>{t('blog.subtitle')}</p>
+            <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>{t('blog.subtitle')}</p>
           </div>
           <Link to="/blogs" className="hidden md:block">
-            <Button variant="outline" className={`rounded-full ${isDark ? '' : 'border-gray-300'}`}>
+            <Button variant="outline" size="sm" className={`rounded-full ${isDark ? '' : 'border-gray-300'}`}>
               {t('blog.viewAll')}
               <ArrowRight className={`w-4 h-4 ms-2 ${isRTL ? 'rotate-180' : ''}`} />
             </Button>
           </Link>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-4">
           {posts.map((post, index) => (
             <motion.div
               key={post.id}
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ delay: index * 0.15, duration: 0.5 }}
+              transition={{ delay: index * 0.1, duration: 0.4 }}
               className="group"
             >
-              <Link to={`/blogs/${post.id}`}>
+              <Link to={`/blogs/${post.slug}`}>
                 <motion.div 
-                  className={`rounded-2xl overflow-hidden border ${
+                  className={`rounded-xl overflow-hidden border ${
                     isDark 
                       ? 'bg-card border-border' 
                       : 'bg-white border-gray-200 shadow-md hover:shadow-lg'
@@ -1060,14 +1063,14 @@ const BlogPreviewSection = () => {
                       transition={{ duration: 0.5 }}
                     />
                   </div>
-                  <div className="p-6">
-                    <Badge variant="secondary" className="mb-3">{post.category}</Badge>
-                    <h4 className={`font-semibold mb-2 group-hover:text-sara-cyan transition-colors line-clamp-2 ${
+                  <div className="p-4">
+                    <Badge variant="secondary" className="mb-2 text-xs">{post.category}</Badge>
+                    <h4 className={`font-semibold mb-1 text-sm group-hover:text-sara-cyan transition-colors line-clamp-2 ${
                       isDark ? 'text-white' : 'text-gray-900'
                     }`}>
                       {post.title}
                     </h4>
-                    <p className={`text-sm line-clamp-2 ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
+                    <p className={`text-xs line-clamp-2 ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
                       {post.excerpt}
                     </p>
                     <div className="mt-4 flex items-center text-sara-cyan text-sm font-medium">
