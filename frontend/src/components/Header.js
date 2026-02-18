@@ -234,7 +234,11 @@ const Header = ({ onOpenPalette }) => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-background/95 backdrop-blur-xl border-t border-border"
+            className={`lg:hidden backdrop-blur-xl border-t ${
+              isDark 
+                ? 'bg-sara-navy/95 border-sara-border' 
+                : 'bg-white/95 border-gray-200'
+            }`}
             data-testid="mobile-menu"
           >
             <div className="max-w-7xl mx-auto px-4 py-4 space-y-2">
@@ -245,7 +249,9 @@ const Header = ({ onOpenPalette }) => {
                   className={`block py-3 px-4 rounded-lg transition-colors ${
                     location.pathname === link.href
                       ? 'bg-sara-cyan/10 text-sara-cyan'
-                      : 'text-muted-foreground hover:bg-muted hover:text-foreground'
+                      : isDark 
+                        ? 'text-gray-400 hover:bg-white/5 hover:text-white' 
+                        : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900'
                   }`}
                   data-testid={`mobile-nav-${link.href.replace('/', '') || 'home'}`}
                 >
