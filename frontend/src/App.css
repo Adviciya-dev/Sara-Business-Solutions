@@ -69,7 +69,7 @@
 /* Chatbot styles */
 .chatbot-launcher {
   position: fixed;
-  bottom: 24px;
+  bottom: 80px;
   z-index: 50;
   transition: all 0.3s ease;
 }
