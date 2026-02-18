@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useInView } from 'framer-motion';
+import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 import { 
   ArrowRight, 
   Award, 
@@ -12,7 +12,11 @@ import {
   Brain,
   ChevronRight,
   Play,
-  MessageCircle
+  MessageCircle,
+  Sparkles,
+  Zap,
+  Shield,
+  Globe
 } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Badge } from '../components/ui/badge';
@@ -20,6 +24,9 @@ import { useLanguage } from '../context/LanguageContext';
 import { useTheme } from '../context/ThemeContext';
 import servicesData from '../data/services.json';
 import WizardSection from '../components/WizardSection';
+import WhatsAppButton from '../components/WhatsAppButton';
+import FloatingLeadForm from '../components/FloatingLeadForm';
+import LeadFormSection from '../components/LeadFormSection';
 
 const HomePage = () => {
   const { t, getLocalizedValue, isRTL } = useLanguage();
