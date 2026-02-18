@@ -61,7 +61,7 @@ const ContactPage = () => {
   return (
     <div className="min-h-screen pt-24" data-testid="contact-page">
       {/* Hero */}
-      <section className="py-16 bg-sara-surface">
+      <section className="py-16 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 dark:from-sara-navy dark:via-sara-surface dark:to-sara-navy">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -72,10 +72,10 @@ const ContactPage = () => {
             <Badge variant="outline" className="text-sara-cyan border-sara-cyan/30 bg-sara-cyan/10 mb-4">
               {t('nav.contact')}
             </Badge>
-            <h1 className="text-4xl md:text-5xl font-bold font-heading text-foreground mb-6">
+            <h1 className="text-4xl md:text-5xl font-bold font-heading text-white mb-6">
               {t('contact.title')}
             </h1>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            <p className="text-lg text-gray-300 max-w-3xl mx-auto">
               {t('contact.subtitle')}
             </p>
           </motion.div>
