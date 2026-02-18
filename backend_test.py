@@ -202,13 +202,12 @@ class SaraAPITester:
         
         # Update lead status if we have a lead ID
         if lead_id:
-            # Note: The update endpoint expects status as a query parameter or body
+            # The update endpoint expects status as a query parameter
             success, _ = self.run_test(
                 "Update Lead Status",
                 "PATCH",
-                f"leads/{lead_id}",
-                200,
-                data={"status": "contacted"}  # This might need adjustment based on actual API
+                f"leads/{lead_id}?status=contacted",
+                200
             )
             
             # Delete the test lead
