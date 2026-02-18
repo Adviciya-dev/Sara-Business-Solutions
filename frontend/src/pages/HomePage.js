@@ -848,20 +848,20 @@ const SuccessStoriesSection = () => {
                     </p>
                   </div>
                   <div>
-                    <p className={`text-xs uppercase tracking-wider mb-1 ${
+                    <p className={`text-[10px] uppercase tracking-wider mb-0.5 ${
                       isDark ? 'text-gray-500' : 'text-gray-400'
                     }`}>
                       {isRTL ? 'الحل' : 'Solution'}
                     </p>
-                    <p className="text-sm text-sara-cyan font-medium">{story.solution}</p>
+                    <p className="text-xs text-sara-cyan font-medium">{story.solution}</p>
                   </div>
                   <div>
-                    <p className={`text-xs uppercase tracking-wider mb-1 ${
+                    <p className={`text-[10px] uppercase tracking-wider mb-0.5 ${
                       isDark ? 'text-gray-500' : 'text-gray-400'
                     }`}>
                       {isRTL ? 'النتيجة' : 'Result'}
                     </p>
-                    <p className="text-sm font-semibold text-green-500">{story.result}</p>
+                    <p className="text-xs font-semibold text-green-500">{story.result}</p>
                   </div>
                 </div>
               </div>
@@ -870,13 +870,13 @@ const SuccessStoriesSection = () => {
         </div>
 
         <motion.div 
-          className="text-center mt-8"
+          className="text-center mt-6"
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
           transition={{ delay: 0.5 }}
         >
           <Link to="/success-stories">
-            <Button variant="outline" className={`rounded-full ${
+            <Button variant="outline" size="sm" className={`rounded-full ${
               isDark ? '' : 'border-gray-300'
             }`}>
               {t('successStoriesSection.viewAll')}
@@ -906,7 +906,7 @@ const ProcessSection = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
+      className={`py-12 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
       data-testid="process-section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -914,27 +914,27 @@ const ProcessSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center mb-12"
+          className="text-center mb-8"
         >
-          <h2 className={`text-3xl md:text-4xl font-bold font-heading mb-4 ${
+          <h2 className={`text-2xl md:text-3xl font-bold font-heading mb-3 ${
             isDark ? 'text-white' : 'text-gray-900'
           }`}>
             {t('process.title')}
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-4 gap-4">
           {steps.map((step, index) => (
             <motion.div
               key={step.key}
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ delay: index * 0.15, duration: 0.5 }}
+              transition={{ delay: index * 0.1, duration: 0.4 }}
               onClick={() => setActiveStep(index)}
               className="cursor-pointer"
             >
               <motion.div 
-                className={`p-6 rounded-2xl border transition-all duration-300 ${
+                className={`p-4 rounded-xl border transition-all duration-300 ${
                   activeStep === index 
                     ? isDark 
                       ? 'bg-sara-cyan/10 border-sara-cyan' 
@@ -945,9 +945,9 @@ const ProcessSection = () => {
                 }`}
                 whileHover={{ y: -5 }}
               >
-                <div className="flex items-center gap-4 mb-4">
+                <div className="flex items-center gap-3 mb-3">
                   <motion.div 
-                    className={`w-10 h-10 rounded-full flex items-center justify-center text-xl transition-colors`}
+                    className={`w-8 h-8 rounded-full flex items-center justify-center text-lg transition-colors`}
                     style={{ 
                       backgroundColor: activeStep === index ? step.color : isDark ? '#1e293b' : '#f1f5f9',
                       color: activeStep === index ? 'white' : step.color
