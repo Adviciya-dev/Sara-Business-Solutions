@@ -146,7 +146,9 @@ const Header = ({ onOpenPalette }) => {
                                     <li key={service.id}>
                                       <Link
                                         to={`/service/${service.slug}`}
-                                        className="text-sm text-muted-foreground hover:text-foreground hover:ps-2 transition-all block py-1 border-s-2 border-transparent hover:border-sara-cyan ps-0"
+                                        className={`text-sm hover:ps-2 transition-all block py-1 border-s-2 border-transparent hover:border-sara-cyan ps-0 ${
+                                          isDark ? 'text-gray-400 hover:text-white' : 'text-gray-600 hover:text-gray-900'
+                                        }`}
                                         data-testid={`mega-menu-service-${service.id}`}
                                       >
                                         {getLocalizedValue(service.name)}
