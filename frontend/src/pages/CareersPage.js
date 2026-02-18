@@ -58,7 +58,7 @@ const CareersPage = () => {
   return (
     <div className="min-h-screen pt-24" data-testid="careers-page">
       {/* Hero */}
-      <section className="py-20 bg-sara-surface relative overflow-hidden">
+      <section className="py-20 bg-gray-50 dark:bg-sara-surface relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -117,7 +117,7 @@ const CareersPage = () => {
       </section>
 
       {/* Open Positions */}
-      <section className="py-16 bg-sara-surface">
+      <section className="py-16 bg-gray-50 dark:bg-sara-surface">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

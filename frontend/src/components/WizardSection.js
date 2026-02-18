@@ -107,7 +107,7 @@ const WizardSection = () => {
   const progress = step === 4 ? 100 : ((step - 1) / 3) * 100;
 
   return (
-    <section className="py-24 bg-sara-surface" data-testid="wizard-section">
+    <section className="py-24 bg-gray-50 dark:bg-sara-surface" data-testid="wizard-section">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

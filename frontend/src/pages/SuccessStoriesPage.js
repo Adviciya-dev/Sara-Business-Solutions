@@ -65,7 +65,7 @@ const SuccessStoriesPage = () => {
   return (
     <div className="min-h-screen pt-24" data-testid="success-stories-page">
       {/* Hero */}
-      <section className="py-16 bg-sara-surface">
+      <section className="py-16 bg-gray-50 dark:bg-sara-surface">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -155,7 +155,7 @@ const SuccessStoriesPage = () => {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-sara-surface">
+      <section className="py-16 bg-gray-50 dark:bg-sara-surface">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
