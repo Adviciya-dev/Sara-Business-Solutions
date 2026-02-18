@@ -73,6 +73,96 @@ const HomePage = () => {
   );
 };
 
+// Trust Badges / Clients Section
+const TrustBadgesSection = () => {
+  const { isRTL } = useLanguage();
+  const { isDark } = useTheme();
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, amount: 0.5 });
+
+  const clients = [
+    { name: 'Elm', logo: '🏛️' },
+    { name: 'Bahamdan Group', logo: '🏢' },
+    { name: 'Saudi Aramco', logo: '⛽' },
+    { name: 'STC', logo: '📱' },
+    { name: 'SABIC', logo: '🏭' },
+    { name: 'Al Rajhi Bank', logo: '🏦' },
+  ];
+
+  return (
+    <section 
+      ref={ref}
+      className={`py-16 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          className="text-center mb-8"
+        >
+          <p className={`text-sm font-medium uppercase tracking-wider ${
+            isDark ? 'text-gray-400' : 'text-gray-500'
+          }`}>
+            {isRTL ? 'موثوق به من قبل الشركات الرائدة' : 'Trusted by Leading Companies'}
+          </p>
+        </motion.div>
+
+        <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
+          {clients.map((client, index) => (
+            <motion.div
+              key={client.name}
+              initial={{ opacity: 0, y: 20 }}
+              animate={isInView ? { opacity: 1, y: 0 } : {}}
+              transition={{ delay: index * 0.1 }}
+              className={`flex items-center gap-2 px-4 py-2 rounded-lg ${
+                isDark ? 'bg-white/5' : 'bg-white shadow-sm'
+              }`}
+            >
+              <span className="text-2xl">{client.logo}</span>
+              <span className={`font-medium ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
+                {client.name}
+              </span>
+            </motion.div>
+          ))}
+        </div>
+
+        {/* Stats */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ delay: 0.5 }}
+          className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12"
+        >
+          {[
+            { value: '20K+', label: isRTL ? 'عميل نشط' : 'Active Clients', icon: Users },
+            { value: '99.9%', label: isRTL ? 'وقت التشغيل' : 'Uptime', icon: Shield },
+            { value: '50+', label: isRTL ? 'حل متكامل' : 'Solutions', icon: Zap },
+            { value: '24/7', label: isRTL ? 'دعم فني' : 'Support', icon: Globe },
+          ].map((stat, index) => (
+            <motion.div
+              key={stat.label}
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={isInView ? { opacity: 1, scale: 1 } : {}}
+              transition={{ delay: 0.6 + index * 0.1 }}
+              className={`text-center p-4 rounded-2xl ${
+                isDark ? 'bg-white/5' : 'bg-white shadow-md'
+              }`}
+            >
+              <stat.icon className="w-8 h-8 mx-auto mb-2 text-sara-cyan" />
+              <p className={`text-2xl md:text-3xl font-bold ${isDark ? 'text-white' : 'text-gray-900'}`}>
+                {stat.value}
+              </p>
+              <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
+                {stat.label}
+              </p>
+            </motion.div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+};
+
 const WhatsAppButton = () => {
   const { isRTL } = useLanguage();
   
