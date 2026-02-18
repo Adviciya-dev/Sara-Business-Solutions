@@ -712,7 +712,7 @@ const CategoryOverviews = () => {
                   key={service.id}
                   initial={{ opacity: 0, y: 20 }}
                   animate={isInView ? { opacity: 1, y: 0 } : {}}
-                  transition={{ delay: categoryIndex * 0.2 + serviceIndex * 0.1, duration: 0.4 }}
+                  transition={{ delay: categoryIndex * 0.1 + serviceIndex * 0.05, duration: 0.3 }}
                 >
                   <Link 
                     to={`/service/${service.slug}`}
@@ -720,29 +720,29 @@ const CategoryOverviews = () => {
                     data-testid={`service-card-${service.id}`}
                   >
                     <motion.div 
-                      className={`p-6 rounded-xl border transition-all duration-300 h-full ${
+                      className={`p-4 rounded-xl border transition-all duration-300 h-full ${
                         isDark 
                           ? 'bg-card border-border hover:border-opacity-50' 
                           : 'bg-white border-gray-200 hover:border-gray-300 shadow-sm hover:shadow-md'
                       }`}
                       whileHover={{ y: -3 }}
                     >
-                      <h4 className={`font-semibold mb-2 group-hover:text-sara-cyan transition-colors ${
+                      <h4 className={`font-semibold mb-1 group-hover:text-sara-cyan transition-colors ${
                         isDark ? 'text-white' : 'text-gray-900'
                       }`}>
                         {getLocalizedValue(service.name)}
                       </h4>
-                      <p className={`text-sm mb-4 line-clamp-2 ${
+                      <p className={`text-xs mb-3 line-clamp-2 ${
                         isDark ? 'text-gray-400' : 'text-gray-600'
                       }`}>
                         {getLocalizedValue(service.shortDesc)}
                       </p>
-                      <div className="flex flex-wrap gap-2">
-                        {service.tags.map((tag) => (
+                      <div className="flex flex-wrap gap-1">
+                        {service.tags.slice(0, 3).map((tag) => (
                           <Badge 
                             key={tag} 
                             variant="secondary" 
-                            className="text-xs"
+                            className="text-[10px] px-2 py-0"
                             style={{ backgroundColor: `${category.color}15`, color: category.color }}
                           >
                             {tag}
