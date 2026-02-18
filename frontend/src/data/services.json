@@ -19,14 +19,48 @@
           "slug": "muqeem",
           "name": { "en": "MUQEEM", "ar": "مقيم" },
           "shortDesc": { "en": "Complete expatriate management and visa services", "ar": "إدارة شاملة للوافدين وخدمات التأشيرات" },
-          "tags": ["Visa", "Compliance", "Government"]
+          "fullDesc": {
+            "en": "MUQEEM is the comprehensive expatriate management system that streamlines all aspects of visa and residence permit management. From initial visa applications to renewals and transfers, MUQEEM handles the entire lifecycle of expatriate documentation with seamless integration to Saudi government portals. Our system ensures 100% compliance with Ministry of Labor regulations while reducing processing time by up to 70%.",
+            "ar": "مقيم هو نظام إدارة الوافدين الشامل الذي يبسط جميع جوانب إدارة التأشيرات وتصاريح الإقامة. من طلبات التأشيرة الأولية إلى التجديدات والتحويلات، يتعامل مقيم مع دورة الحياة الكاملة لوثائق الوافدين مع التكامل السلس مع البوابات الحكومية السعودية."
+          },
+          "features": [
+            { "en": "Automated visa application processing", "ar": "معالجة آلية لطلبات التأشيرات" },
+            { "en": "Real-time status tracking", "ar": "تتبع الحالة في الوقت الفعلي" },
+            { "en": "Compliance monitoring dashboard", "ar": "لوحة مراقبة الامتثال" },
+            { "en": "Document expiry alerts", "ar": "تنبيهات انتهاء صلاحية الوثائق" },
+            { "en": "Bulk processing capabilities", "ar": "إمكانيات المعالجة بالجملة" },
+            { "en": "Integration with MOL & GOSI", "ar": "التكامل مع وزارة العمل والتأمينات" }
+          ],
+          "tags": ["Visa", "Compliance", "Government"],
+          "benefits": [
+            { "value": "70%", "label": { "en": "Faster Processing", "ar": "معالجة أسرع" } },
+            { "value": "100%", "label": { "en": "Compliance Rate", "ar": "معدل الامتثال" } },
+            { "value": "24/7", "label": { "en": "System Availability", "ar": "توفر النظام" } }
+          ]
         },
         {
           "id": "tamm",
           "slug": "tamm",
           "name": { "en": "TAMM", "ar": "تم" },
           "shortDesc": { "en": "Abu Dhabi government services integration", "ar": "تكامل خدمات حكومة أبوظبي" },
-          "tags": ["Government", "UAE", "Services"]
+          "fullDesc": {
+            "en": "TAMM provides seamless access to Abu Dhabi's unified government services platform. Our integration solution enables businesses operating in the UAE to efficiently manage licensing, permits, and regulatory compliance through a single interface. With TAMM, you can handle everything from trade license renewals to employee visa processing.",
+            "ar": "يوفر تم وصولاً سلساً إلى منصة الخدمات الحكومية الموحدة في أبوظبي. يمكّن حل التكامل الخاص بنا الشركات العاملة في الإمارات من إدارة التراخيص والتصاريح والامتثال التنظيمي بكفاءة من خلال واجهة واحدة."
+          },
+          "features": [
+            { "en": "Trade license management", "ar": "إدارة الرخص التجارية" },
+            { "en": "Employee visa processing", "ar": "معالجة تأشيرات الموظفين" },
+            { "en": "NOC applications", "ar": "طلبات عدم الممانعة" },
+            { "en": "Document attestation", "ar": "توثيق المستندات" },
+            { "en": "Permit renewals", "ar": "تجديد التصاريح" },
+            { "en": "Status notifications", "ar": "إشعارات الحالة" }
+          ],
+          "tags": ["Government", "UAE", "Services"],
+          "benefits": [
+            { "value": "50+", "label": { "en": "Services Integrated", "ar": "خدمة متكاملة" } },
+            { "value": "60%", "label": { "en": "Time Saved", "ar": "توفير الوقت" } },
+            { "value": "1", "label": { "en": "Unified Platform", "ar": "منصة موحدة" } }
+          ]
         }
       ]
     },
@@ -49,14 +83,48 @@
           "slug": "bayzat",
           "name": { "en": "BAYZAT", "ar": "بيزات" },
           "shortDesc": { "en": "All-in-one HR, payroll, and insurance platform", "ar": "منصة شاملة للموارد البشرية والرواتب والتأمين" },
-          "tags": ["HR", "Payroll", "Insurance"]
+          "fullDesc": {
+            "en": "BAYZAT is the region's leading HR technology platform that combines payroll processing, benefits administration, and insurance management in one seamless solution. Trusted by over 3,000 companies across the GCC, BAYZAT automates your entire HR operations while ensuring compliance with local labor laws. From onboarding to offboarding, manage your entire employee lifecycle effortlessly.",
+            "ar": "بيزات هي منصة تكنولوجيا الموارد البشرية الرائدة في المنطقة التي تجمع بين معالجة الرواتب وإدارة المزايا وإدارة التأمين في حل واحد سلس. موثوق بها من قبل أكثر من 3000 شركة في دول مجلس التعاون الخليجي."
+          },
+          "features": [
+            { "en": "Automated payroll processing", "ar": "معالجة الرواتب الآلية" },
+            { "en": "Health insurance management", "ar": "إدارة التأمين الصحي" },
+            { "en": "Leave management system", "ar": "نظام إدارة الإجازات" },
+            { "en": "Employee self-service portal", "ar": "بوابة الخدمة الذاتية للموظفين" },
+            { "en": "WPS compliance", "ar": "الامتثال لنظام حماية الأجور" },
+            { "en": "Benefits enrollment", "ar": "التسجيل في المزايا" }
+          ],
+          "tags": ["HR", "Payroll", "Insurance"],
+          "benefits": [
+            { "value": "80%", "label": { "en": "Admin Time Saved", "ar": "توفير وقت الإدارة" } },
+            { "value": "3K+", "label": { "en": "Companies Trust Us", "ar": "شركة تثق بنا" } },
+            { "value": "99%", "label": { "en": "Payroll Accuracy", "ar": "دقة الرواتب" } }
+          ]
         },
         {
           "id": "solut",
           "slug": "solut",
           "name": { "en": "SOLUT", "ar": "سولوت" },
           "shortDesc": { "en": "Performance management and employee engagement", "ar": "إدارة الأداء ومشاركة الموظفين" },
-          "tags": ["Performance", "Engagement", "HR"]
+          "fullDesc": {
+            "en": "SOLUT is a comprehensive performance management platform designed to drive employee engagement and organizational excellence. With features like OKR tracking, continuous feedback, and 360-degree reviews, SOLUT helps you build a high-performance culture. Our AI-powered analytics provide actionable insights to identify top performers and development opportunities.",
+            "ar": "سولوت هي منصة شاملة لإدارة الأداء مصممة لتعزيز مشاركة الموظفين والتميز المؤسسي. مع ميزات مثل تتبع OKR والتغذية الراجعة المستمرة ومراجعات 360 درجة، يساعدك سولوت على بناء ثقافة عالية الأداء."
+          },
+          "features": [
+            { "en": "OKR & goal tracking", "ar": "تتبع الأهداف والنتائج الرئيسية" },
+            { "en": "360-degree feedback", "ar": "التغذية الراجعة 360 درجة" },
+            { "en": "Continuous performance reviews", "ar": "مراجعات الأداء المستمرة" },
+            { "en": "Employee recognition", "ar": "تقدير الموظفين" },
+            { "en": "Skills gap analysis", "ar": "تحليل فجوات المهارات" },
+            { "en": "Career development paths", "ar": "مسارات التطوير الوظيفي" }
+          ],
+          "tags": ["Performance", "Engagement", "HR"],
+          "benefits": [
+            { "value": "45%", "label": { "en": "Higher Engagement", "ar": "مشاركة أعلى" } },
+            { "value": "30%", "label": { "en": "Better Retention", "ar": "احتفاظ أفضل" } },
+            { "value": "2x", "label": { "en": "Goal Achievement", "ar": "تحقيق الأهداف" } }
+          ]
         }
       ]
     },
@@ -79,7 +147,26 @@
           "slug": "rasid",
           "name": { "en": "RASID", "ar": "راصد" },
           "shortDesc": { "en": "Advanced fleet tracking and management system", "ar": "نظام متقدم لتتبع وإدارة الأسطول" },
-          "tags": ["Fleet", "GPS", "Logistics"]
+          "fullDesc": {
+            "en": "RASID is the ultimate fleet management solution for businesses of all sizes. Our advanced GPS tracking technology provides real-time visibility into your entire fleet, while intelligent route optimization reduces fuel costs by up to 30%. With predictive maintenance alerts, driver behavior monitoring, and comprehensive analytics, RASID helps you maximize fleet efficiency and minimize operational costs.",
+            "ar": "راصد هو الحل النهائي لإدارة الأسطول للشركات من جميع الأحجام. توفر تقنية تتبع GPS المتقدمة لدينا رؤية في الوقت الفعلي لأسطولك بالكامل، بينما يقلل تحسين المسار الذكي من تكاليف الوقود بنسبة تصل إلى 30%."
+          },
+          "features": [
+            { "en": "Real-time GPS tracking", "ar": "تتبع GPS في الوقت الفعلي" },
+            { "en": "Route optimization", "ar": "تحسين المسار" },
+            { "en": "Fuel consumption monitoring", "ar": "مراقبة استهلاك الوقود" },
+            { "en": "Driver behavior analysis", "ar": "تحليل سلوك السائق" },
+            { "en": "Maintenance scheduling", "ar": "جدولة الصيانة" },
+            { "en": "Geofencing alerts", "ar": "تنبيهات السياج الجغرافي" },
+            { "en": "Trip history & reports", "ar": "سجل الرحلات والتقارير" },
+            { "en": "Mobile app for drivers", "ar": "تطبيق جوال للسائقين" }
+          ],
+          "tags": ["Fleet", "GPS", "Logistics"],
+          "benefits": [
+            { "value": "40%", "label": { "en": "Cost Reduction", "ar": "تخفيض التكاليف" } },
+            { "value": "30%", "label": { "en": "Fuel Savings", "ar": "توفير الوقود" } },
+            { "value": "25%", "label": { "en": "Improved Efficiency", "ar": "تحسين الكفاءة" } }
+          ]
         }
       ]
     },
@@ -102,7 +189,26 @@
           "slug": "cloud-pbx",
           "name": { "en": "Cloud PBX", "ar": "نظام الهاتف السحابي" },
           "shortDesc": { "en": "Cloud-based phone system for business communications", "ar": "نظام هاتف سحابي لاتصالات الأعمال" },
-          "tags": ["Cloud", "VoIP", "Communication"]
+          "fullDesc": {
+            "en": "Cloud PBX revolutionizes your business communications with a feature-rich, cloud-based phone system. Say goodbye to expensive hardware and maintenance costs. Our solution offers crystal-clear voice quality, intelligent call routing, IVR menus, call recording, and advanced analytics. Scale effortlessly as your business grows, with numbers in 100+ countries and seamless integration with your CRM.",
+            "ar": "يحدث Cloud PBX ثورة في اتصالات عملك من خلال نظام هاتف سحابي غني بالميزات. قل وداعاً لتكاليف الأجهزة والصيانة الباهظة. يوفر حلنا جودة صوت فائقة الوضوح وتوجيه ذكي للمكالمات وقوائم IVR وتسجيل المكالمات وتحليلات متقدمة."
+          },
+          "features": [
+            { "en": "Virtual phone numbers", "ar": "أرقام هاتف افتراضية" },
+            { "en": "Intelligent call routing", "ar": "توجيه ذكي للمكالمات" },
+            { "en": "IVR & auto-attendant", "ar": "الرد الآلي التفاعلي" },
+            { "en": "Call recording & analytics", "ar": "تسجيل المكالمات والتحليلات" },
+            { "en": "CRM integration", "ar": "التكامل مع CRM" },
+            { "en": "Mobile & desktop apps", "ar": "تطبيقات الجوال وسطح المكتب" },
+            { "en": "Video conferencing", "ar": "مؤتمرات الفيديو" },
+            { "en": "Team messaging", "ar": "رسائل الفريق" }
+          ],
+          "tags": ["Cloud", "VoIP", "Communication"],
+          "benefits": [
+            { "value": "60%", "label": { "en": "Cost Savings", "ar": "توفير التكاليف" } },
+            { "value": "100+", "label": { "en": "Countries Coverage", "ar": "تغطية الدول" } },
+            { "value": "99.9%", "label": { "en": "Uptime SLA", "ar": "اتفاقية مستوى الخدمة" } }
+          ]
         }
       ]
     },
@@ -125,42 +231,146 @@
           "slug": "seo-aeo-geo",
           "name": { "en": "SEO, AEO & GEO Services", "ar": "خدمات تحسين محركات البحث" },
           "shortDesc": { "en": "Dominate search rankings with AI-optimized SEO strategies", "ar": "تصدر نتائج البحث مع استراتيجيات SEO المدعومة بالذكاء الاصطناعي" },
-          "tags": ["SEO", "AI", "Growth"]
+          "fullDesc": {
+            "en": "Our comprehensive search optimization services go beyond traditional SEO. We implement Answer Engine Optimization (AEO) for voice search and AI assistants, plus Generative Engine Optimization (GEO) for AI-powered search results. Our data-driven approach combines technical excellence with content strategy to help you dominate search rankings and capture high-intent traffic.",
+            "ar": "تتجاوز خدمات تحسين البحث الشاملة لدينا SEO التقليدي. نحن ننفذ تحسين محرك الإجابة (AEO) للبحث الصوتي والمساعدين الذكيين، بالإضافة إلى تحسين المحرك التوليدي (GEO) لنتائج البحث المدعومة بالذكاء الاصطناعي."
+          },
+          "features": [
+            { "en": "Technical SEO audits", "ar": "تدقيقات SEO التقنية" },
+            { "en": "Keyword research & strategy", "ar": "بحث الكلمات الرئيسية والاستراتيجية" },
+            { "en": "Content optimization", "ar": "تحسين المحتوى" },
+            { "en": "Voice search optimization", "ar": "تحسين البحث الصوتي" },
+            { "en": "AI search optimization", "ar": "تحسين البحث بالذكاء الاصطناعي" },
+            { "en": "Link building", "ar": "بناء الروابط" },
+            { "en": "Local SEO", "ar": "SEO المحلي" },
+            { "en": "Performance tracking", "ar": "تتبع الأداء" }
+          ],
+          "tags": ["SEO", "AI", "Growth"],
+          "benefits": [
+            { "value": "300%", "label": { "en": "Traffic Increase", "ar": "زيادة الزيارات" } },
+            { "value": "Top 3", "label": { "en": "Rankings Achieved", "ar": "ترتيب محقق" } },
+            { "value": "5x", "label": { "en": "Lead Generation", "ar": "توليد العملاء" } }
+          ]
         },
         {
           "id": "content-marketing",
           "slug": "content-marketing",
           "name": { "en": "Content Marketing", "ar": "تسويق المحتوى" },
           "shortDesc": { "en": "Engaging content that converts visitors into customers", "ar": "محتوى جذاب يحول الزوار إلى عملاء" },
-          "tags": ["Marketing", "Content", "Strategy"]
+          "fullDesc": {
+            "en": "Our content marketing services help you build authority and drive conversions through strategic storytelling. From blog posts and whitepapers to videos and infographics, we create compelling content that resonates with your audience and supports your business goals. Our AI-enhanced content creation ensures consistency and scalability.",
+            "ar": "تساعدك خدمات تسويق المحتوى لدينا على بناء السلطة وزيادة التحويلات من خلال السرد الاستراتيجي. من منشورات المدونات والأوراق البيضاء إلى مقاطع الفيديو والرسوم البيانية، نصنع محتوى مقنعاً يتردد صداه مع جمهورك."
+          },
+          "features": [
+            { "en": "Content strategy development", "ar": "تطوير استراتيجية المحتوى" },
+            { "en": "Blog & article writing", "ar": "كتابة المدونات والمقالات" },
+            { "en": "Video production", "ar": "إنتاج الفيديو" },
+            { "en": "Infographic design", "ar": "تصميم الرسوم البيانية" },
+            { "en": "Social media content", "ar": "محتوى وسائل التواصل" },
+            { "en": "Email newsletters", "ar": "النشرات الإخبارية" }
+          ],
+          "tags": ["Marketing", "Content", "Strategy"],
+          "benefits": [
+            { "value": "200%", "label": { "en": "Engagement Boost", "ar": "زيادة التفاعل" } },
+            { "value": "50%", "label": { "en": "Lead Quality", "ar": "جودة العملاء" } },
+            { "value": "3x", "label": { "en": "Brand Visibility", "ar": "ظهور العلامة" } }
+          ]
         },
         {
           "id": "growth-marketing",
           "slug": "growth-marketing",
           "name": { "en": "Growth Marketing", "ar": "تسويق النمو" },
           "shortDesc": { "en": "Data-driven campaigns on Google, Meta, LinkedIn, Amazon & X", "ar": "حملات قائمة على البيانات على جوجل وميتا ولينكد إن" },
-          "tags": ["Ads", "Growth", "Analytics"]
+          "fullDesc": {
+            "en": "Accelerate your growth with data-driven digital advertising campaigns. Our growth marketing team specializes in performance marketing across Google Ads, Meta (Facebook/Instagram), LinkedIn, Amazon, and X (Twitter). We combine creative excellence with rigorous A/B testing and attribution modeling to maximize your ROAS.",
+            "ar": "سرّع نموك من خلال حملات إعلانية رقمية قائمة على البيانات. يتخصص فريق تسويق النمو لدينا في التسويق بالأداء عبر إعلانات جوجل وميتا ولينكد إن وأمازون وإكس."
+          },
+          "features": [
+            { "en": "Google Ads management", "ar": "إدارة إعلانات جوجل" },
+            { "en": "Meta advertising", "ar": "إعلانات ميتا" },
+            { "en": "LinkedIn B2B campaigns", "ar": "حملات لينكد إن B2B" },
+            { "en": "Conversion rate optimization", "ar": "تحسين معدل التحويل" },
+            { "en": "Attribution modeling", "ar": "نمذجة الإسناد" },
+            { "en": "A/B testing", "ar": "اختبار A/B" }
+          ],
+          "tags": ["Ads", "Growth", "Analytics"],
+          "benefits": [
+            { "value": "400%", "label": { "en": "ROAS Average", "ar": "متوسط العائد" } },
+            { "value": "50%", "label": { "en": "Lower CPA", "ar": "تكلفة اكتساب أقل" } },
+            { "value": "10M+", "label": { "en": "Ad Spend Managed", "ar": "إنفاق إعلاني مُدار" } }
+          ]
         },
         {
           "id": "web-development",
           "slug": "web-development",
           "name": { "en": "Web Development", "ar": "تطوير المواقع" },
           "shortDesc": { "en": "Enterprise-grade websites and web applications", "ar": "مواقع وتطبيقات ويب بمستوى المؤسسات" },
-          "tags": ["Development", "Enterprise"]
+          "fullDesc": {
+            "en": "Build your digital presence with enterprise-grade web solutions. Our full-stack development team creates high-performance websites and web applications using cutting-edge technologies like React, Next.js, and Node.js. From corporate websites to complex SaaS platforms, we deliver solutions that scale with your business.",
+            "ar": "ابنِ حضورك الرقمي بحلول ويب على مستوى المؤسسات. يصنع فريق التطوير الكامل لدينا مواقع ويب وتطبيقات عالية الأداء باستخدام أحدث التقنيات مثل React و Next.js و Node.js."
+          },
+          "features": [
+            { "en": "Custom web development", "ar": "تطوير ويب مخصص" },
+            { "en": "E-commerce platforms", "ar": "منصات التجارة الإلكترونية" },
+            { "en": "Progressive web apps", "ar": "تطبيقات الويب التقدمية" },
+            { "en": "API development", "ar": "تطوير واجهات برمجة التطبيقات" },
+            { "en": "CMS integration", "ar": "تكامل أنظمة إدارة المحتوى" },
+            { "en": "Performance optimization", "ar": "تحسين الأداء" }
+          ],
+          "tags": ["Development", "Enterprise"],
+          "benefits": [
+            { "value": "99.9%", "label": { "en": "Uptime Guarantee", "ar": "ضمان وقت التشغيل" } },
+            { "value": "< 2s", "label": { "en": "Load Time", "ar": "وقت التحميل" } },
+            { "value": "100+", "label": { "en": "Projects Delivered", "ar": "مشروع منفذ" } }
+          ]
         },
         {
           "id": "mobile-app-development",
           "slug": "mobile-app-development",
           "name": { "en": "Mobile Application Development", "ar": "تطوير تطبيقات الجوال" },
           "shortDesc": { "en": "Native and cross-platform mobile solutions", "ar": "حلول جوال أصلية ومتعددة المنصات" },
-          "tags": ["Mobile", "iOS", "Android"]
+          "fullDesc": {
+            "en": "Transform your mobile experience with custom app development. We build native iOS and Android applications, as well as cross-platform solutions using React Native and Flutter. Our apps are designed for performance, security, and exceptional user experience, with seamless integration to your backend systems.",
+            "ar": "حوّل تجربتك على الجوال مع تطوير التطبيقات المخصصة. نبني تطبيقات iOS و Android الأصلية، بالإضافة إلى حلول متعددة المنصات باستخدام React Native و Flutter."
+          },
+          "features": [
+            { "en": "Native iOS development", "ar": "تطوير iOS أصلي" },
+            { "en": "Native Android development", "ar": "تطوير Android أصلي" },
+            { "en": "Cross-platform apps", "ar": "تطبيقات متعددة المنصات" },
+            { "en": "UI/UX design", "ar": "تصميم واجهة وتجربة المستخدم" },
+            { "en": "App store optimization", "ar": "تحسين متجر التطبيقات" },
+            { "en": "Maintenance & support", "ar": "الصيانة والدعم" }
+          ],
+          "tags": ["Mobile", "iOS", "Android"],
+          "benefits": [
+            { "value": "4.8+", "label": { "en": "App Store Rating", "ar": "تقييم المتجر" } },
+            { "value": "1M+", "label": { "en": "Downloads", "ar": "تحميل" } },
+            { "value": "50+", "label": { "en": "Apps Launched", "ar": "تطبيق أُطلق" } }
+          ]
         },
         {
           "id": "qa-testing",
           "slug": "qa-testing",
           "name": { "en": "Quality Assurance & Testing", "ar": "ضمان الجودة والاختبار" },
           "shortDesc": { "en": "Comprehensive QA services to ensure flawless products", "ar": "خدمات ضمان جودة شاملة لمنتجات خالية من الأخطاء" },
-          "tags": ["QA", "Testing", "Automation"]
+          "fullDesc": {
+            "en": "Ensure software excellence with our comprehensive QA and testing services. Our team of certified testers provides manual and automated testing, performance testing, security audits, and continuous integration testing. We help you ship high-quality software faster with fewer bugs and better user satisfaction.",
+            "ar": "اضمن تميز البرمجيات مع خدمات ضمان الجودة والاختبار الشاملة لدينا. يقدم فريقنا من المختبرين المعتمدين اختبارات يدوية وآلية واختبارات أداء وتدقيقات أمنية."
+          },
+          "features": [
+            { "en": "Manual testing", "ar": "الاختبار اليدوي" },
+            { "en": "Automated testing", "ar": "الاختبار الآلي" },
+            { "en": "Performance testing", "ar": "اختبار الأداء" },
+            { "en": "Security testing", "ar": "اختبار الأمان" },
+            { "en": "API testing", "ar": "اختبار واجهات برمجة التطبيقات" },
+            { "en": "Regression testing", "ar": "اختبار الانحدار" }
+          ],
+          "tags": ["QA", "Testing", "Automation"],
+          "benefits": [
+            { "value": "95%", "label": { "en": "Bug Detection Rate", "ar": "معدل اكتشاف الأخطاء" } },
+            { "value": "60%", "label": { "en": "Faster Releases", "ar": "إصدارات أسرع" } },
+            { "value": "100%", "label": { "en": "Test Coverage", "ar": "تغطية الاختبار" } }
+          ]
         }
       ]
     },
@@ -183,7 +393,26 @@
           "slug": "kaleem",
           "name": { "en": "Kaleem", "ar": "كليم" },
           "shortDesc": { "en": "AI-powered chatbot and virtual assistant", "ar": "روبوت دردشة ومساعد افتراضي مدعوم بالذكاء الاصطناعي" },
-          "tags": ["AI", "Chatbot", "Automation"]
+          "fullDesc": {
+            "en": "Kaleem is your intelligent AI assistant powered by the latest GPT technology. Deploy conversational AI that understands your business, answers customer queries 24/7, captures leads, and provides personalized recommendations. Kaleem can be customized to match your brand voice and integrated with your existing systems for seamless automation.",
+            "ar": "كليم هو مساعدك الذكي المدعوم بأحدث تقنيات GPT. انشر ذكاء اصطناعي محادثاً يفهم عملك ويجيب على استفسارات العملاء على مدار الساعة ويلتقط العملاء المحتملين ويقدم توصيات مخصصة."
+          },
+          "features": [
+            { "en": "GPT-5.2 powered responses", "ar": "استجابات مدعومة بـ GPT-5.2" },
+            { "en": "Multi-language support", "ar": "دعم متعدد اللغات" },
+            { "en": "Lead capture & qualification", "ar": "التقاط وتأهيل العملاء" },
+            { "en": "Custom knowledge base", "ar": "قاعدة معرفية مخصصة" },
+            { "en": "CRM integration", "ar": "التكامل مع CRM" },
+            { "en": "Analytics dashboard", "ar": "لوحة التحليلات" },
+            { "en": "Human handoff", "ar": "التحويل للموظف البشري" },
+            { "en": "Brand customization", "ar": "تخصيص العلامة التجارية" }
+          ],
+          "tags": ["AI", "Chatbot", "Automation"],
+          "benefits": [
+            { "value": "24/7", "label": { "en": "Availability", "ar": "التوفر" } },
+            { "value": "80%", "label": { "en": "Query Resolution", "ar": "حل الاستفسارات" } },
+            { "value": "5x", "label": { "en": "Lead Conversion", "ar": "تحويل العملاء" } }
+          ]
         }
       ]
     }
