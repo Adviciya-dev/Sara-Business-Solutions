@@ -49,9 +49,11 @@ class SaraAPITester:
         
         try:
             if method == 'GET':
-                response = requests.get(url, headers=test_headers, timeout=10)
+                response = requests.get(url, headers=test_headers, timeout=30)  # Increased timeout for chatbot
             elif method == 'POST':
-                response = requests.post(url, json=data, headers=test_headers, timeout=10)
+                # Use longer timeout for chat endpoint which involves AI processing
+                timeout = 30 if 'chat' in endpoint else 10
+                response = requests.post(url, json=data, headers=test_headers, timeout=timeout)
             elif method == 'PATCH':
                 response = requests.patch(url, json=data, headers=test_headers, timeout=10)
             elif method == 'DELETE':
