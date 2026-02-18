@@ -1,0 +1,140 @@
+{
+  "brand_identity": {
+    "name": "SARA Business Solutions",
+    "logo_url": "https://customer-assets.emergentagent.com/job_command-center-sa/artifacts/fwhjuivt_logo-1-2048x531.png",
+    "vision": "The Digital Oasis: A futuristic command center for Saudi enterprise and government excellence.",
+    "tone": "Authoritative, Visionary, Secure, Advanced, Trustworthy (Royal Quality).",
+    "persona": "E1 - The Anti-AI Designer"
+  },
+  "typography": {
+    "english": {
+      "headings": {
+        "family": "Outfit",
+        "weights": ["400", "700", "900"],
+        "cdn": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap"
+      },
+      "body": {
+        "family": "Inter",
+        "weights": ["400", "500", "600"],
+        "cdn": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      }
+    },
+    "arabic": {
+      "headings": {
+        "family": "Cairo",
+        "weights": ["500", "700", "900"],
+        "cdn": "https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&display=swap"
+      },
+      "body": {
+        "family": "IBM Plex Sans Arabic",
+        "weights": ["400", "500", "600"],
+        "cdn": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap"
+      }
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight",
+      "h2": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-semibold",
+      "body": "text-base md:text-lg leading-relaxed text-muted-foreground",
+      "caption": "text-sm text-muted-foreground uppercase tracking-widest"
+    }
+  },
+  "colors": {
+    "base": {
+      "background": "#020817",
+      "foreground": "#F8FAFC",
+      "surface": "#0F172A",
+      "border": "#1E293B"
+    },
+    "primary": {
+      "default": "#06b6d4",
+      "hover": "#0891b2",
+      "foreground": "#FFFFFF"
+    },
+    "accents": {
+      "government": "#2563EB",
+      "hr": "#7C3AED",
+      "fleet": "#10B981",
+      "telecom": "#F97316",
+      "advanced": "#2DD4BF",
+      "ai": "#D946EF"
+    },
+    "status": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "light": "bg-white/70 backdrop-blur-xl border border-white/20 shadow-lg",
+      "dark": "bg-black/40 backdrop-blur-xl border border-white/10 shadow-2xl",
+      "card": "bg-slate-900/50 backdrop-blur-md border border-slate-800/50 hover:border-cyan-500/50 transition-colors duration-300"
+    },
+    "gradients": {
+      "hero_glow": "bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-cyan-900/20 via-slate-900/0 to-slate-900/0",
+      "text_gradient": "bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-400"
+    },
+    "shadows": {
+      "neon": "shadow-[0_0_20px_rgba(6,182,212,0.15)]",
+      "floating": "shadow-2xl shadow-black/50"
+    }
+  },
+  "layout_strategy": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_y": "py-24 md:py-32",
+      "element_gap": "gap-8"
+    },
+    "grid_bento": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 auto-rows-[minmax(180px,auto)]",
+    "rtl_handling": "Use logical properties (ms-*, me-*, ps-*, pe-*) OR tailwind 'rtl:' modifier. Ensure dir='rtl' is set on html tag for Arabic mode."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-cyan-500 text-white hover:bg-cyan-600 rounded-full px-8 py-3 font-semibold shadow-lg shadow-cyan-500/20 transition-all hover:scale-105 active:scale-95",
+      "outline": "border border-slate-700 bg-transparent hover:bg-slate-800 text-white rounded-full px-8 py-3 transition-all",
+      "ghost": "text-slate-300 hover:text-white hover:bg-slate-800/50 rounded-lg px-4 py-2"
+    },
+    "cards": {
+      "service": "group relative overflow-hidden rounded-3xl bg-slate-900/50 border border-slate-800 p-8 hover:bg-slate-800/80 transition-all duration-500",
+      "feature": "bg-slate-950 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/30 transition-colors"
+    },
+    "inputs": {
+      "base": "bg-slate-900/50 border-slate-800 focus:border-cyan-500 focus:ring-cyan-500/20 rounded-lg h-12"
+    }
+  },
+  "image_urls": {
+    "hero_bg": "https://images.unsplash.com/photo-1663900108404-a05e8bf82cda?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "ceo_message": "https://images.pexels.com/photos/8939108/pexels-photo-8939108.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "meeting": "https://images.pexels.com/photos/5257001/pexels-photo-5257001.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "services": {
+      "government": "https://images.pexels.com/photos/29546669/pexels-photo-29546669.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "advanced_tech": "https://images.unsplash.com/photo-1636108935910-0188b979550d?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "ai": "https://images.unsplash.com/photo-1644350341494-2ddc19a69c8e?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "telecom": "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "fleet": "https://images.pexels.com/photos/35501717/pexels-photo-35501717.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "hr": "https://images.pexels.com/photos/8554063/pexels-photo-8554063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    "placeholders": {
+      "logo": "https://customer-assets.emergentagent.com/job_command-center-sa/artifacts/fwhjuivt_logo-1-2048x531.png"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. THEME: Implement a 'Dark Mode First' strategy for the Marketing/Hero pages to convey the 'Command Center' vibe. Allow toggle to Light mode for heavy data/dashboard views.",
+    "2. RTL: Implement full RTL support. Use a Context Provider to manage 'lang' (ar/en) and 'dir' (rtl/ltr). When 'ar' is active, flip chevron icons and directional cues.",
+    "3. FONTS: Dynamically switch font classes based on language. English = Outfit/Inter. Arabic = Cairo/IBM Plex Sans Arabic.",
+    "4. HERO: Build the 'Command Center' Hero with a 3D-style tilted card deck or floating glass panels showing stats/metrics.",
+    "5. NAVIGATION: Build a 'Mega Menu' with glassmorphism that opens on hover/click, categorizing the 6 service pillars.",
+    "6. CHATBOT: 'Kaleem' must be a floating widget (bottom-right RTL / bottom-left LTR) with a distinct AI avatar icon.",
+    "7. WIZARD: 'Find My Solution' should be a step-by-step full-screen overlay or large section with smooth framer-motion transitions.",
+    "8. DASHBOARD: Use 'Shadcn/UI' components but heavily customized with the 'SARA Navy' palette. Use Recharts for analytics.",
+    "9. DATA-TESTID: Add data-testid to ALL interactive elements (e.g., 'nav-menu-item-gov', 'hero-cta-button', 'lang-switch-ar')."
+  ],
+  "universal_guidelines": [
+    "Do NOT use default shadcn styles. Override radius to 'xl' or '2xl' for a modern feel.",
+    "Use 'lenis' for smooth scrolling on the marketing page.",
+    "Avoid gradients on text unless it's a very large heading.",
+    "Ensure contrast ratios are met, especially for the cyan accent on dark backgrounds."
+  ]
+}
