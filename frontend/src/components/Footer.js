@@ -36,7 +36,7 @@ const Footer = () => {
                 href="https://linkedin.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-full bg-sara-surface hover:bg-sara-cyan/10 text-muted-foreground hover:text-sara-cyan transition-colors"
+                className="p-2 rounded-full bg-white/10 dark:bg-sara-surface hover:bg-sara-cyan/10 text-muted-foreground hover:text-sara-cyan transition-colors"
                 data-testid="social-linkedin"
               >
                 <Linkedin className="w-5 h-5" />
@@ -45,7 +45,7 @@ const Footer = () => {
                 href="https://twitter.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-full bg-sara-surface hover:bg-sara-cyan/10 text-muted-foreground hover:text-sara-cyan transition-colors"
+                className="p-2 rounded-full bg-white/10 dark:bg-sara-surface hover:bg-sara-cyan/10 text-muted-foreground hover:text-sara-cyan transition-colors"
                 data-testid="social-twitter"
               >
                 <Twitter className="w-5 h-5" />
