@@ -139,11 +139,23 @@ Build a world-class, enterprise-grade website for SARA Business Solutions – a 
 - [ ] Case study filtering
 - [ ] Blog search functionality
 
+### Phase 4 - Light Theme Bug Fix ✅ (Dec 2025)
+- [x] **Fixed Light Theme Visibility Issues** across all pages:
+  - HomePage, ContactPage, ServicesPage, BlogsPage
+  - CareersPage, WhoWeArePage, SuccessStoriesPage
+  - ServiceDetailPage, CategoryPage
+  - WizardSection, Footer
+- [x] Replaced hardcoded `bg-sara-surface` with theme-aware `bg-gray-50 dark:bg-sara-surface`
+- [x] All form labels, buttons, and text now visible in light mode
+- [x] Theme toggle (theme-switcher) working correctly
+
 ## Testing Status
 - Backend: 100% (21/21 tests passed)
-- Frontend: 100% verified
+- Frontend: 100% verified (light/dark theme)
 - Mobile: Verified on 375x812 viewport
-- Test report: /app/test_reports/iteration_3.json
+- Test reports: 
+  - /app/test_reports/iteration_3.json
+  - /app/test_reports/iteration_4.json (Light Theme Fix)
 
 ## Files Structure
 ```
