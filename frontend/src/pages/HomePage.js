@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useInView, useScroll, useTransform } from 'framer-motion';
+import { motion, useInView } from 'framer-motion';
 import { 
   ArrowRight, 
   Award, 
@@ -12,7 +12,6 @@ import {
   Brain,
   ChevronRight,
   Play,
-  MessageCircle,
   Sparkles,
   Zap,
   Shield,
@@ -29,52 +28,26 @@ import FloatingLeadForm from '../components/FloatingLeadForm';
 import LeadFormSection from '../components/LeadFormSection';
 
 const HomePage = () => {
-  const { t, getLocalizedValue, isRTL } = useLanguage();
-  
   return (
     <div className="min-h-screen" data-testid="home-page">
-      {/* Hero Section */}
       <HeroSection />
-      
-      {/* Clients & Trust Section */}
       <TrustBadgesSection />
-      
-      {/* Video Showcase */}
       <VideoShowcase />
-      
-      {/* Service Universe */}
       <ServiceUniverse />
-      
-      {/* Category Overviews */}
       <CategoryOverviews />
-      
-      {/* Find My Solution Wizard */}
       <WizardSection />
-      
-      {/* Lead Form Section */}
       <LeadFormSection />
-      
-      {/* Success Stories */}
       <SuccessStoriesSection />
-      
-      {/* Process Section */}
       <ProcessSection />
-      
-      {/* Blog Preview */}
       <BlogPreviewSection />
-      
-      {/* Final CTA */}
       <FinalCTASection />
-      
-      {/* Floating Elements */}
       <WhatsAppButton />
       <FloatingLeadForm />
     </div>
   );
 };
 
-// Trust Badges / Clients Section
-const TrustBadgesSection = () => {
+const HeroSection = () => {
   const { t, isRTL } = useLanguage();
   const { isDark } = useTheme();
   
@@ -96,13 +69,20 @@ const TrustBadgesSection = () => {
     >
       {/* Animated Background */}
       <div className="absolute inset-0 overflow-hidden">
-        {/* Gradient orbs */}
-        <div className={`absolute top-1/4 -left-1/4 w-96 h-96 rounded-full blur-3xl ${
-          isDark ? 'bg-sara-cyan/10' : 'bg-sara-cyan/5'
-        }`} />
-        <div className={`absolute bottom-1/4 -right-1/4 w-96 h-96 rounded-full blur-3xl ${
-          isDark ? 'bg-purple-500/10' : 'bg-purple-500/5'
-        }`} />
+        <motion.div 
+          className={`absolute top-1/4 -left-1/4 w-96 h-96 rounded-full blur-3xl ${
+            isDark ? 'bg-sara-cyan/10' : 'bg-sara-cyan/5'
+          }`}
+          animate={{ x: [0, 50, 0], y: [0, 30, 0] }}
+          transition={{ duration: 15, repeat: Infinity, ease: 'easeInOut' }}
+        />
+        <motion.div 
+          className={`absolute bottom-1/4 -right-1/4 w-96 h-96 rounded-full blur-3xl ${
+            isDark ? 'bg-purple-500/10' : 'bg-purple-500/5'
+          }`}
+          animate={{ x: [0, -50, 0], y: [0, -30, 0] }}
+          transition={{ duration: 18, repeat: Infinity, ease: 'easeInOut' }}
+        />
         
         {/* Grid pattern */}
         <div 
@@ -112,6 +92,27 @@ const TrustBadgesSection = () => {
             backgroundSize: '50px 50px'
           }}
         />
+
+        {/* Floating particles */}
+        {[...Array(20)].map((_, i) => (
+          <motion.div
+            key={i}
+            className={`absolute w-2 h-2 rounded-full ${isDark ? 'bg-sara-cyan/30' : 'bg-sara-cyan/20'}`}
+            style={{
+              left: `${Math.random() * 100}%`,
+              top: `${Math.random() * 100}%`,
+            }}
+            animate={{
+              y: [0, -30, 0],
+              opacity: [0.2, 0.8, 0.2],
+            }}
+            transition={{
+              duration: 3 + Math.random() * 2,
+              repeat: Infinity,
+              delay: Math.random() * 2,
+            }}
+          />
+        ))}
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
@@ -123,26 +124,48 @@ const TrustBadgesSection = () => {
             transition={{ duration: 0.6 }}
             className="space-y-8"
           >
-            <Badge 
-              variant="outline" 
-              className={`text-sara-cyan border-sara-cyan/30 ${
-                isDark ? 'bg-sara-cyan/10' : 'bg-sara-cyan/5'
-              }`}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2 }}
             >
-              {t('hero.eyebrow')}
-            </Badge>
+              <Badge 
+                variant="outline" 
+                className={`text-sara-cyan border-sara-cyan/30 ${
+                  isDark ? 'bg-sara-cyan/10' : 'bg-sara-cyan/5'
+                }`}
+              >
+                <Sparkles className="w-3 h-3 mr-1" />
+                {t('hero.eyebrow')}
+              </Badge>
+            </motion.div>
             
-            <h1 className={`text-4xl sm:text-5xl lg:text-6xl font-bold font-heading leading-tight ${
-              isDark ? 'text-white' : 'text-gray-900'
-            }`}>
+            <motion.h1 
+              className={`text-4xl sm:text-5xl lg:text-6xl font-bold font-heading leading-tight ${
+                isDark ? 'text-white' : 'text-gray-900'
+              }`}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.3 }}
+            >
               {t('hero.title')}
-            </h1>
+            </motion.h1>
             
-            <p className={`text-lg max-w-xl ${isDark ? 'text-gray-300' : 'text-gray-600'}`}>
+            <motion.p 
+              className={`text-lg max-w-xl ${isDark ? 'text-gray-300' : 'text-gray-600'}`}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.4 }}
+            >
               {t('hero.subtitle')}
-            </p>
+            </motion.p>
 
-            <div className="flex flex-wrap gap-4">
+            <motion.div 
+              className="flex flex-wrap gap-4"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.5 }}
+            >
               <Link to="/contact">
                 <Button 
                   size="lg" 
@@ -165,29 +188,32 @@ const TrustBadgesSection = () => {
                   {t('hero.ctaSecondary')}
                 </Button>
               </Link>
-            </div>
+            </motion.div>
 
             {/* Trust Badges */}
-            <div className="flex flex-wrap items-center gap-6 pt-4">
-              <div className="flex items-center gap-2">
-                <Award className="w-5 h-5 text-sara-cyan" />
-                <span className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
-                  {t('hero.stats.years')}
-                </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Users className="w-5 h-5 text-sara-cyan" />
-                <span className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
-                  {t('hero.stats.clients')}
-                </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Building2 className="w-5 h-5 text-sara-cyan" />
-                <span className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
-                  {t('hero.stats.partners')}
-                </span>
-              </div>
-            </div>
+            <motion.div 
+              className="flex flex-wrap items-center gap-6 pt-4"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.6 }}
+            >
+              {[
+                { icon: Award, text: t('hero.stats.years') },
+                { icon: Users, text: t('hero.stats.clients') },
+                { icon: Building2, text: t('hero.stats.partners') },
+              ].map((item, index) => (
+                <motion.div 
+                  key={index}
+                  className="flex items-center gap-2"
+                  whileHover={{ scale: 1.05 }}
+                >
+                  <item.icon className="w-5 h-5 text-sara-cyan" />
+                  <span className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
+                    {item.text}
+                  </span>
+                </motion.div>
+              ))}
+            </motion.div>
           </motion.div>
 
           {/* Right - Animated Control Deck */}
@@ -317,6 +343,98 @@ const StatCard = ({ value, label, isDark }) => (
   </div>
 );
 
+const TrustBadgesSection = () => {
+  const { isRTL } = useLanguage();
+  const { isDark } = useTheme();
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, amount: 0.5 });
+
+  const clients = [
+    { name: 'Elm', logo: '🏛️' },
+    { name: 'Bahamdan Group', logo: '🏢' },
+    { name: 'Saudi Aramco', logo: '⛽' },
+    { name: 'STC', logo: '📱' },
+    { name: 'SABIC', logo: '🏭' },
+    { name: 'Al Rajhi Bank', logo: '🏦' },
+  ];
+
+  return (
+    <section 
+      ref={ref}
+      className={`py-16 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
+      data-testid="trust-badges-section"
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          className="text-center mb-8"
+        >
+          <p className={`text-sm font-medium uppercase tracking-wider ${
+            isDark ? 'text-gray-400' : 'text-gray-500'
+          }`}>
+            {isRTL ? 'موثوق به من قبل الشركات الرائدة' : 'Trusted by Leading Companies'}
+          </p>
+        </motion.div>
+
+        <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
+          {clients.map((client, index) => (
+            <motion.div
+              key={client.name}
+              initial={{ opacity: 0, y: 20 }}
+              animate={isInView ? { opacity: 1, y: 0 } : {}}
+              transition={{ delay: index * 0.1 }}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className={`flex items-center gap-2 px-4 py-2 rounded-lg transition-shadow ${
+                isDark ? 'bg-white/5 hover:bg-white/10' : 'bg-white shadow-sm hover:shadow-md'
+              }`}
+            >
+              <span className="text-2xl">{client.logo}</span>
+              <span className={`font-medium ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
+                {client.name}
+              </span>
+            </motion.div>
+          ))}
+        </div>
+
+        {/* Stats */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ delay: 0.5 }}
+          className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12"
+        >
+          {[
+            { value: '20K+', label: isRTL ? 'عميل نشط' : 'Active Clients', icon: Users },
+            { value: '99.9%', label: isRTL ? 'وقت التشغيل' : 'Uptime', icon: Shield },
+            { value: '50+', label: isRTL ? 'حل متكامل' : 'Solutions', icon: Zap },
+            { value: '24/7', label: isRTL ? 'دعم فني' : 'Support', icon: Globe },
+          ].map((stat, index) => (
+            <motion.div
+              key={stat.label}
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={isInView ? { opacity: 1, scale: 1 } : {}}
+              transition={{ delay: 0.6 + index * 0.1 }}
+              whileHover={{ scale: 1.05 }}
+              className={`text-center p-4 rounded-2xl transition-shadow ${
+                isDark ? 'bg-white/5 hover:bg-white/10' : 'bg-white shadow-md hover:shadow-lg'
+              }`}
+            >
+              <stat.icon className="w-8 h-8 mx-auto mb-2 text-sara-cyan" />
+              <p className={`text-2xl md:text-3xl font-bold ${isDark ? 'text-white' : 'text-gray-900'}`}>
+                {stat.value}
+              </p>
+              <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
+                {stat.label}
+              </p>
+            </motion.div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+};
+
 const VideoShowcase = () => {
   const { isRTL } = useLanguage();
   const { isDark } = useTheme();
@@ -327,7 +445,7 @@ const VideoShowcase = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
+      className={`py-24 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
       data-testid="video-showcase"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -365,7 +483,7 @@ const VideoShowcase = () => {
           className="relative max-w-4xl mx-auto"
         >
           <div className={`video-container aspect-video rounded-2xl overflow-hidden ${
-            isDark ? 'bg-sara-navy' : 'bg-gray-200'
+            isDark ? 'bg-sara-surface' : 'bg-gray-200'
           }`}>
             {!isPlaying ? (
               <>
@@ -380,9 +498,13 @@ const VideoShowcase = () => {
                   className="absolute inset-0 flex items-center justify-center group"
                   data-testid="video-play-button"
                 >
-                  <div className="w-20 h-20 rounded-full bg-sara-cyan/90 flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg shadow-sara-cyan/30">
+                  <motion.div 
+                    className="w-20 h-20 rounded-full bg-sara-cyan/90 flex items-center justify-center shadow-lg shadow-sara-cyan/30"
+                    whileHover={{ scale: 1.1 }}
+                    whileTap={{ scale: 0.95 }}
+                  >
                     <Play className="w-8 h-8 text-white ms-1" />
-                  </div>
+                  </motion.div>
                 </button>
                 <div className="absolute bottom-6 left-6 right-6 text-white">
                   <h3 className="text-xl font-semibold mb-1">
@@ -427,10 +549,28 @@ const ServiceUniverse = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 relative overflow-hidden ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
+      className={`py-24 relative overflow-hidden ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
       data-testid="service-universe-section"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Floating background elements */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <motion.div
+          className={`absolute top-20 left-10 w-64 h-64 rounded-full blur-3xl ${
+            isDark ? 'bg-purple-500/5' : 'bg-purple-500/10'
+          }`}
+          animate={{ x: [0, 30, 0], y: [0, -20, 0] }}
+          transition={{ duration: 10, repeat: Infinity }}
+        />
+        <motion.div
+          className={`absolute bottom-20 right-10 w-64 h-64 rounded-full blur-3xl ${
+            isDark ? 'bg-cyan-500/5' : 'bg-cyan-500/10'
+          }`}
+          animate={{ x: [0, -30, 0], y: [0, 20, 0] }}
+          transition={{ duration: 12, repeat: Infinity }}
+        />
+      </div>
+
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -443,6 +583,7 @@ const ServiceUniverse = () => {
               isDark ? 'bg-sara-cyan/10' : 'bg-sara-cyan/5'
             }`}
           >
+            <Sparkles className="w-3 h-3 mr-1" />
             Smart Solutions Hub
           </Badge>
           <h2 className={`text-3xl md:text-4xl font-bold font-heading mb-4 ${
@@ -471,19 +612,22 @@ const ServiceUniverse = () => {
                   className="block group"
                   data-testid={`service-universe-${category.id}`}
                 >
-                  <div 
+                  <motion.div 
                     className={`relative p-6 rounded-2xl border transition-all duration-300 h-full ${
                       isDark 
-                        ? 'bg-sara-surface border-sara-border hover:border-opacity-50' 
+                        ? 'bg-sara-navy border-sara-border hover:border-opacity-50' 
                         : 'bg-white border-gray-200 hover:border-gray-300 shadow-md hover:shadow-xl'
                     }`}
+                    whileHover={{ y: -5, scale: 1.02 }}
                   >
-                    <div 
-                      className="w-12 h-12 rounded-xl flex items-center justify-center mb-4 transition-transform group-hover:scale-110"
+                    <motion.div 
+                      className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
                       style={{ backgroundColor: `${category.color}20` }}
+                      whileHover={{ rotate: [0, -10, 10, 0] }}
+                      transition={{ duration: 0.5 }}
                     >
                       <Icon className="w-6 h-6" style={{ color: category.color }} />
-                    </div>
+                    </motion.div>
                     <h3 className={`font-semibold mb-2 group-hover:text-sara-cyan transition-colors ${
                       isDark ? 'text-white' : 'text-gray-900'
                     }`}>
@@ -501,7 +645,7 @@ const ServiceUniverse = () => {
                       {category.services.length} {isRTL ? 'خدمات' : 'services'}
                       <ChevronRight className={`w-4 h-4 ms-1 ${isRTL ? 'rotate-180' : ''}`} />
                     </div>
-                  </div>
+                  </motion.div>
                 </Link>
               </motion.div>
             );
@@ -521,7 +665,7 @@ const CategoryOverviews = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
+      className={`py-24 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
       data-testid="category-overviews-section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -535,9 +679,10 @@ const CategoryOverviews = () => {
           >
             <div className="flex items-center justify-between mb-8">
               <div className="flex items-center gap-4">
-                <div 
+                <motion.div 
                   className="w-2 h-12 rounded-full"
                   style={{ backgroundColor: category.color }}
+                  whileHover={{ scaleY: 1.2 }}
                 />
                 <div>
                   <h3 className={`text-2xl font-bold font-heading ${
@@ -571,11 +716,14 @@ const CategoryOverviews = () => {
                     className="block group"
                     data-testid={`service-card-${service.id}`}
                   >
-                    <div className={`p-6 rounded-xl border transition-all duration-300 h-full ${
-                      isDark 
-                        ? 'bg-card border-border hover:border-opacity-50' 
-                        : 'bg-white border-gray-200 hover:border-gray-300 shadow-sm hover:shadow-md'
-                    }`}>
+                    <motion.div 
+                      className={`p-6 rounded-xl border transition-all duration-300 h-full ${
+                        isDark 
+                          ? 'bg-card border-border hover:border-opacity-50' 
+                          : 'bg-white border-gray-200 hover:border-gray-300 shadow-sm hover:shadow-md'
+                      }`}
+                      whileHover={{ y: -3 }}
+                    >
                       <h4 className={`font-semibold mb-2 group-hover:text-sara-cyan transition-colors ${
                         isDark ? 'text-white' : 'text-gray-900'
                       }`}>
@@ -598,7 +746,7 @@ const CategoryOverviews = () => {
                           </Badge>
                         ))}
                       </div>
-                    </div>
+                    </motion.div>
                   </Link>
                 </motion.div>
               ))}
@@ -646,7 +794,7 @@ const SuccessStoriesSection = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
+      className={`py-24 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
       data-testid="success-stories-section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -673,6 +821,7 @@ const SuccessStoriesSection = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: index * 0.15, duration: 0.5 }}
+              whileHover={{ y: -5 }}
               className="group"
             >
               <div className={`p-6 rounded-2xl border h-full flex flex-col transition-all ${
@@ -717,7 +866,12 @@ const SuccessStoriesSection = () => {
           ))}
         </div>
 
-        <div className="text-center mt-8">
+        <motion.div 
+          className="text-center mt-8"
+          initial={{ opacity: 0 }}
+          animate={isInView ? { opacity: 1 } : {}}
+          transition={{ delay: 0.5 }}
+        >
           <Link to="/success-stories">
             <Button variant="outline" className={`rounded-full ${
               isDark ? '' : 'border-gray-300'
@@ -726,7 +880,7 @@ const SuccessStoriesSection = () => {
               <ArrowRight className={`w-4 h-4 ms-2 ${isRTL ? 'rotate-180' : ''}`} />
             </Button>
           </Link>
-        </div>
+        </motion.div>
       </div>
     </section>
   );
@@ -749,7 +903,7 @@ const ProcessSection = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
+      className={`py-24 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
       data-testid="process-section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -776,7 +930,7 @@ const ProcessSection = () => {
               onClick={() => setActiveStep(index)}
               className="cursor-pointer"
             >
-              <div 
+              <motion.div 
                 className={`p-6 rounded-2xl border transition-all duration-300 ${
                   activeStep === index 
                     ? isDark 
@@ -786,17 +940,20 @@ const ProcessSection = () => {
                       ? 'bg-card border-border hover:border-sara-cyan/50' 
                       : 'bg-white border-gray-200 hover:border-sara-cyan/50 shadow-md'
                 }`}
+                whileHover={{ y: -5 }}
               >
                 <div className="flex items-center gap-4 mb-4">
-                  <div 
+                  <motion.div 
                     className={`w-10 h-10 rounded-full flex items-center justify-center text-xl transition-colors`}
                     style={{ 
                       backgroundColor: activeStep === index ? step.color : isDark ? '#1e293b' : '#f1f5f9',
                       color: activeStep === index ? 'white' : step.color
                     }}
+                    animate={activeStep === index ? { scale: [1, 1.1, 1] } : {}}
+                    transition={{ duration: 0.3 }}
                   >
                     {index + 1}
-                  </div>
+                  </motion.div>
                   <span className="text-2xl">{step.icon}</span>
                 </div>
                 <h4 className={`font-semibold mb-2 ${isDark ? 'text-white' : 'text-gray-900'}`}>
@@ -805,7 +962,7 @@ const ProcessSection = () => {
                 <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
                   {t(`process.steps.${step.key}.description`)}
                 </p>
-              </div>
+              </motion.div>
             </motion.div>
           ))}
         </div>
@@ -847,7 +1004,7 @@ const BlogPreviewSection = () => {
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
+      className={`py-24 ${isDark ? 'bg-sara-surface' : 'bg-gray-50'}`}
       data-testid="blog-preview-section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -883,16 +1040,21 @@ const BlogPreviewSection = () => {
               className="group"
             >
               <Link to={`/blogs/${post.id}`}>
-                <div className={`rounded-2xl overflow-hidden border ${
-                  isDark 
-                    ? 'bg-card border-border' 
-                    : 'bg-white border-gray-200 shadow-md hover:shadow-lg'
-                }`}>
+                <motion.div 
+                  className={`rounded-2xl overflow-hidden border ${
+                    isDark 
+                      ? 'bg-card border-border' 
+                      : 'bg-white border-gray-200 shadow-md hover:shadow-lg'
+                  }`}
+                  whileHover={{ y: -5 }}
+                >
                   <div className="aspect-video overflow-hidden">
-                    <img 
+                    <motion.img 
                       src={post.image} 
                       alt={post.title}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="w-full h-full object-cover"
+                      whileHover={{ scale: 1.05 }}
+                      transition={{ duration: 0.5 }}
                     />
                   </div>
                   <div className="p-6">
@@ -910,7 +1072,7 @@ const BlogPreviewSection = () => {
                       <ArrowRight className={`w-4 h-4 ms-1 group-hover:translate-x-1 transition-transform ${isRTL ? 'rotate-180' : ''}`} />
                     </div>
                   </div>
-                </div>
+                </motion.div>
               </Link>
             </motion.div>
           ))}
@@ -944,12 +1106,20 @@ const FinalCTASection = () => {
     >
       {/* Background decoration */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className={`absolute -top-1/2 -right-1/2 w-full h-full rounded-full blur-3xl ${
-          isDark ? 'bg-sara-cyan/5' : 'bg-sara-cyan/10'
-        }`} />
-        <div className={`absolute -bottom-1/2 -left-1/2 w-full h-full rounded-full blur-3xl ${
-          isDark ? 'bg-purple-500/5' : 'bg-purple-500/10'
-        }`} />
+        <motion.div 
+          className={`absolute -top-1/2 -right-1/2 w-full h-full rounded-full blur-3xl ${
+            isDark ? 'bg-sara-cyan/5' : 'bg-sara-cyan/10'
+          }`}
+          animate={{ rotate: 360 }}
+          transition={{ duration: 60, repeat: Infinity, ease: 'linear' }}
+        />
+        <motion.div 
+          className={`absolute -bottom-1/2 -left-1/2 w-full h-full rounded-full blur-3xl ${
+            isDark ? 'bg-purple-500/5' : 'bg-purple-500/10'
+          }`}
+          animate={{ rotate: -360 }}
+          transition={{ duration: 80, repeat: Infinity, ease: 'linear' }}
+        />
       </div>
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -959,6 +1129,19 @@ const FinalCTASection = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
+          <motion.div
+            initial={{ scale: 0 }}
+            whileInView={{ scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2, type: 'spring' }}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-sara-cyan/20 to-purple-500/20 mb-6"
+          >
+            <Sparkles className="w-4 h-4 text-sara-cyan" />
+            <span className={`text-sm font-medium ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
+              {isRTL ? 'جاهز للبدء؟' : 'Ready to Get Started?'}
+            </span>
+          </motion.div>
+
           <h2 className={`text-3xl md:text-4xl font-bold font-heading mb-6 ${
             isDark ? 'text-white' : 'text-gray-900'
           }`}>
@@ -966,24 +1149,28 @@ const FinalCTASection = () => {
           </h2>
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/contact">
-              <Button 
-                size="lg" 
-                className="bg-sara-cyan hover:bg-sara-cyanHover text-white rounded-full px-8 shadow-lg shadow-sara-cyan/30"
-                data-testid="final-cta-button"
-              >
-                {t('cta.button')}
-                <ArrowRight className={`w-4 h-4 ms-2 ${isRTL ? 'rotate-180' : ''}`} />
-              </Button>
+              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+                <Button 
+                  size="lg" 
+                  className="bg-sara-cyan hover:bg-sara-cyanHover text-white rounded-full px-8 shadow-lg shadow-sara-cyan/30"
+                  data-testid="final-cta-button"
+                >
+                  {t('cta.button')}
+                  <ArrowRight className={`w-4 h-4 ms-2 ${isRTL ? 'rotate-180' : ''}`} />
+                </Button>
+              </motion.div>
             </Link>
             <a href="tel:+966123456789">
-              <Button 
-                size="lg" 
-                variant="outline" 
-                className={`rounded-full px-8 ${isDark ? '' : 'border-gray-300'}`}
-              >
-                <Phone className="w-4 h-4 me-2" />
-                {t('cta.call')}
-              </Button>
+              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+                <Button 
+                  size="lg" 
+                  variant="outline" 
+                  className={`rounded-full px-8 ${isDark ? '' : 'border-gray-300'}`}
+                >
+                  <Phone className="w-4 h-4 me-2" />
+                  {t('cta.call')}
+                </Button>
+              </motion.div>
             </a>
           </div>
         </motion.div>
