@@ -54,7 +54,9 @@ const Header = ({ onOpenPalette }) => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'py-2 bg-background/80 backdrop-blur-xl border-b border-border shadow-lg'
+          ? isDark 
+            ? 'py-2 bg-sara-navy/90 backdrop-blur-xl border-b border-sara-border shadow-lg'
+            : 'py-2 bg-white/90 backdrop-blur-xl border-b border-gray-200 shadow-lg'
           : 'py-4 bg-transparent'
       }`}
       data-testid="header"
