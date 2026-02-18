@@ -663,50 +663,50 @@ const CategoryOverviews = () => {
   const { getLocalizedValue, isRTL } = useLanguage();
   const { isDark } = useTheme();
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, amount: 0.2 });
+  const isInView = useInView(ref, { once: true, amount: 0.1 });
 
   return (
     <section 
       ref={ref} 
-      className={`py-24 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
+      className={`py-12 ${isDark ? 'bg-sara-navy' : 'bg-white'}`}
       data-testid="category-overviews-section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {servicesData.categories.slice(0, 3).map((category, categoryIndex) => (
+        {servicesData.categories.map((category, categoryIndex) => (
           <motion.div
             key={category.id}
             initial={{ opacity: 0, y: 40 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ delay: categoryIndex * 0.2, duration: 0.6 }}
-            className="mb-16 last:mb-0"
+            transition={{ delay: categoryIndex * 0.1, duration: 0.5 }}
+            className="mb-10 last:mb-0"
           >
-            <div className="flex items-center justify-between mb-8">
-              <div className="flex items-center gap-4">
+            <div className="flex items-center justify-between mb-5">
+              <div className="flex items-center gap-3">
                 <motion.div 
-                  className="w-2 h-12 rounded-full"
+                  className="w-1.5 h-10 rounded-full"
                   style={{ backgroundColor: category.color }}
                   whileHover={{ scaleY: 1.2 }}
                 />
                 <div>
-                  <h3 className={`text-2xl font-bold font-heading ${
+                  <h3 className={`text-xl font-bold font-heading ${
                     isDark ? 'text-white' : 'text-gray-900'
                   }`}>
                     {getLocalizedValue(category.name)}
                   </h3>
-                  <p className={isDark ? 'text-gray-400' : 'text-gray-600'}>
+                  <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
                     {getLocalizedValue(category.description)}
                   </p>
                 </div>
               </div>
               <Link to={`/services/${category.slug}`}>
-                <Button variant="ghost" className="group" style={{ color: category.color }}>
+                <Button variant="ghost" size="sm" className="group" style={{ color: category.color }}>
                   {isRTL ? 'عرض الكل' : 'View all'}
                   <ChevronRight className={`w-4 h-4 ms-1 group-hover:translate-x-1 transition-transform ${isRTL ? 'rotate-180' : ''}`} />
                 </Button>
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {category.services.map((service, serviceIndex) => (
                 <motion.div
                   key={service.id}
