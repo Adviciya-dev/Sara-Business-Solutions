@@ -31,7 +31,7 @@ code {
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
+    --background: 210 40% 98%;
     --foreground: 222 47% 11%;
     --card: 0 0% 100%;
     --card-foreground: 222 47% 11%;
@@ -39,16 +39,16 @@ code {
     --popover-foreground: 222 47% 11%;
     --primary: 187 80% 43%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 215 28% 17%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 215 25% 27%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
     --muted-foreground: 215 16% 47%;
-    --accent: 215 28% 17%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
-    --border: 215 28% 17%;
-    --input: 215 28% 17%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
     --ring: 187 80% 43%;
     --radius: 0.75rem;
     --chart-1: 12 76% 61%;
@@ -101,12 +101,20 @@ code {
   height: 8px;
 }
 
-::-webkit-scrollbar-track {
+.dark ::-webkit-scrollbar-track {
   @apply bg-sara-navy;
 }
 
-::-webkit-scrollbar-thumb {
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+.dark ::-webkit-scrollbar-thumb {
   @apply bg-sara-border rounded-full;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
 }
 
 ::-webkit-scrollbar-thumb:hover {
@@ -115,16 +123,26 @@ code {
 
 /* Glass morphism utilities */
 .glass {
-  @apply bg-black/40 backdrop-blur-xl border border-white/10;
+  @apply backdrop-blur-xl border border-white/10;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.dark .glass {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+:root:not(.dark) .glass {
+  background: rgba(255, 255, 255, 0.8);
+  border-color: rgba(0, 0, 0, 0.1);
 }
 
 .glass-light {
-  @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-lg;
+  @apply bg-white/80 backdrop-blur-xl border border-gray-200 shadow-lg;
 }
 
 /* Gradient text */
 .gradient-text {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-400;
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-foreground to-muted-foreground;
 }
 
 .gradient-text-cyan {
@@ -177,7 +195,7 @@ html {
 
 /* Loading skeleton */
 .skeleton {
-  @apply animate-pulse bg-gradient-to-r from-sara-surface via-sara-border to-sara-surface bg-[length:200%_100%];
+  @apply animate-pulse bg-gradient-to-r from-muted via-muted-foreground/10 to-muted bg-[length:200%_100%];
 }
 
 /* Hero glow effect */
@@ -207,8 +225,120 @@ html {
 .border-category-advanced { border-color: #2DD4BF; }
 .border-category-ai { border-color: #D946EF; }
 
+/* Light theme specific overrides */
+:root:not(.dark) .hero-section {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+:root:not(.dark) .hero-gradient {
+  background: radial-gradient(ellipse at center top, rgba(6, 182, 212, 0.08) 0%, transparent 60%);
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+}
+
+/* Video container */
+.video-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Particle effect */
+.particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(6, 182, 212, 0.5);
+  border-radius: 50%;
+  animation: float-particle 10s infinite;
+}
+
+@keyframes float-particle {
+  0%, 100% {
+    transform: translateY(100vh) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
 @layer base {
   [data-debug-wrapper="true"] {
     display: contents !important;
   }
+}
+
+/* Ensure text visibility in both themes */
+.dark .text-on-dark {
+  @apply text-white;
+}
+
+:root:not(.dark) .text-on-dark {
+  @apply text-gray-900;
+}
+
+/* Card styles for both themes */
+.theme-card {
+  @apply bg-card border border-border;
+}
+
+.dark .theme-card {
+  @apply bg-sara-surface border-sara-border;
+}
+
+:root:not(.dark) .theme-card {
+  @apply bg-white border-gray-200 shadow-md;
+}
+
+/* Hero specific light theme */
+:root:not(.dark) .hero-content {
+  @apply text-gray-900;
+}
+
+:root:not(.dark) .hero-subtitle {
+  @apply text-gray-600;
+}
+
+/* Section backgrounds */
+.section-alt {
+  @apply bg-muted/50;
+}
+
+.dark .section-alt {
+  @apply bg-sara-surface;
+}
+
+:root:not(.dark) .section-alt {
+  @apply bg-gray-50;
 }
